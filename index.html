@@ -172,13 +172,15 @@ function distKm(a,b){const R=6371,dLa=(b[0]-a[0])*Math.PI/180,dLo=(b[1]-a[1])*Ma
  const x=Math.sin(dLa/2)**2+Math.cos(a[0]*Math.PI/180)*Math.cos(b[0]*Math.PI/180)*Math.sin(dLo/2)**2;
  return 2*R*Math.asin(Math.sqrt(x))}
 function fmtDate(d){return d?d.toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'}):''}
-const scoped=()=>F.field?VENUES.filter(v=>v.fields.includes(F.field)):VENUES;
+const UNV='⚠️ Unverified — Hati-hati';const scoped=()=>F.field===UNV?VENUES.filter(v=>!v.verified):F.field?VENUES.filter(v=>v.verified&&v.fields.includes(F.field)):VENUES.filter(v=>v.verified);
 
 function renderPicker(){
- const fields=Object.entries(fieldCount).sort((a,b)=>b[1]-a[1]);
- $('pickerHint').textContent=num(VENUES.length)+' venue lintas '+fields.length+' kategori keilmuan. Ketuk satu kategori untuk melihat dashboard dan daftarnya.';
- $('pickGrid').innerHTML='<button class="pick all" data-field=""><b>Semua keilmuan</b><small>'+num(VENUES.length)+' venue</small></button>'+
-  fields.map(([f,n])=>'<button class="pick" data-field="'+esc(f)+'"><b>'+esc(f)+'</b><small>'+num(n)+' venue</small></button>').join('');
+ const vc={};VENUES.filter(v=>v.verified).forEach(v=>v.fields.forEach(f=>vc[f]=(vc[f]||0)+1));
+ const fields=Object.entries(vc).sort((a,b)=>b[1]-a[1]);const nv=VENUES.filter(v=>v.verified).length,nu=VENUES.length-nv;
+ $('pickerHint').textContent=num(nv)+' venue terindeks terverifikasi (Scopus/IEEE/ACM/Google Scholar/SINTA/WoS) lintas '+fields.length+' kategori. Yang belum terverifikasi dipisah di kategori Unverified.';
+ $('pickGrid').innerHTML='<button class="pick all" data-field=""><b>Semua terverifikasi</b><small>'+num(nv)+' venue</small></button>'+
+  fields.map(([f,n])=>'<button class="pick" data-field="'+esc(f)+'"><b>'+esc(f)+'</b><small>'+num(n)+' venue terindeks</small></button>').join('')+
+  '<button class="pick" data-field="'+UNV+'" style="border-color:#f59e0b"><b>'+UNV+'</b><small>'+num(nu)+' venue — indeks SINTA/Scopus belum terverifikasi, cek dulu sebelum submit/bayar</small></button>';
 }
 $('pickGrid').addEventListener('click',e=>{const b=e.target.closest('[data-field]');if(b)pickField(b.dataset.field)});
 function pickField(f){
@@ -186,7 +188,7 @@ function pickField(f){
  $('q').value='';$('sort').value='rel';syncChips();detailDone=false;$('dashDetail').open=false;
  $('picker').hidden=true;$('dashboard').hidden=false;$('catalog').hidden=false;
  $('dashTitle').textContent='Dashboard — '+(F.field||'Semua keilmuan');
- $('catTitle').textContent='Katalog — '+(F.field||'Semua keilmuan');
+ $('catTitle').textContent='Katalog — '+(F.field||'Semua terverifikasi');if(F.field===UNV)alert('Hati-hati: kategori Unverified berisi venue yang indeks SINTA/Scopus-nya belum terverifikasi. Verifikasi di situs resmi Scopus/SINTA sebelum submit atau membayar.');
  renderDashboard();renderReset();go('dashboard');
 }
 $('changeField').onclick=()=>{$('picker').hidden=false;$('dashboard').hidden=true;$('catalog').hidden=true;go('picker')};
