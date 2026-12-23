@@ -1,0 +1,603 @@
+[
+ {
+  "name": "Carbon Neutrality",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Springer / Shanghai Jiao Tong University",
+  "date": "Rolling",
+  "timeline": "~10 minggu submit-publikasi (DOAJ)",
+  "cost": "APC berlaku untuk submit ≥1 Okt 2026; nominal cek situs resmi",
+  "web": "https://link.springer.com/journal/43979/how-to-publish-with-us",
+  "submit": "https://link.springer.com/journal/43979/how-to-publish-with-us",
+  "caveat": "APC ditanggung SJTU hanya untuk submit sebelum 1 Okt 2026 menurut halaman Springer; WoS-ESCI Q1.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://researchramp.com/carbon-emissions-carbon-neutrality-and-climate-policy.html"
+ },
+ {
+  "name": "Biofuel Research Journal",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Alpha Creation Enterprise / Green Wave Publishing",
+  "date": "Rolling",
+  "timeline": "~8 minggu submit-publikasi",
+  "cost": "Rp0 (no APC)",
+  "web": "https://www.biofueljournal.com",
+  "submit": "https://www.biofueljournal.com",
+  "caveat": "Biofuel/bioteknologi/lingkungan; WoS-ESCI.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/biofuel-research-journal-22928782/"
+ },
+ {
+  "name": "Biodiversitas — Journal of Biological Diversity",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q2",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Sebelas Maret (UNS)",
+  "date": "Rolling",
+  "timeline": "Review ~6 minggu",
+  "cost": "USD 320",
+  "web": "https://smujo.id/biodiv/",
+  "submit": "https://smujo.id/biodiv/",
+  "caveat": "Scopus Q2, SINTA 1 (profil SINTA); APC tercatat USD 250-320, konfirmasi situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scopus.com/sourceid/21100332431?origin=sourceInfo&zone=refpointrank"
+ },
+ {
+  "name": "Jurnal Pengelolaan Sumberdaya Alam dan Lingkungan (JPSL)",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "IPB University",
+  "date": "Rolling",
+  "timeline": "6 edisi/tahun",
+  "cost": "Rp3.000.000",
+  "web": "http://journal.ipb.ac.id/index.php/jpsl&",
+  "submit": "https://submission2-journal.ipb.ac.id/jpsl",
+  "caveat": "Scopus Q3 (Scimago), SINTA 1 s.d. Vol.13 No.4 2027; waiver APC bersyarat.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.ipb.ac.id/index.php/jpsl/announcement/view/337"
+ },
+ {
+  "name": "BIOTROPIA — The Southeast Asian Journal of Tropical Biology",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "SEAMEO BIOTROP",
+  "date": "Rolling",
+  "timeline": "Rolling; cek situs resmi",
+  "cost": "Rp0 (no submission/publication charge)",
+  "web": "https://journal.biotrop.org/index.php/biotropia/",
+  "submit": "https://journal.biotrop.org/index.php/biotropia/about/submissions",
+  "caveat": "Scopus sejak 2012 menurut situs resmi; sertifikat language editing wajib untuk naskah diterima.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.biotrop.org/index.php/biotropia/focus"
+ },
+ {
+  "name": "Makara Journal of Science",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Indonesia",
+  "date": "Rolling",
+  "timeline": "Keputusan proses review ≤14 hari awal",
+  "cost": "APC mulai submit 1 Jul 2025; nominal cek situs resmi",
+  "web": "https://scholarhub.ui.ac.id/science/",
+  "submit": "https://scholarhub.ui.ac.id/science/",
+  "caveat": "Material/fisika/kimia/biologi; Scopus Q3-Q4 tergantung kategori, WoS-ESCI.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://scholarhub.ui.ac.id/science/about.html"
+ },
+ {
+  "name": "Jurnal Kesehatan Lingkungan (Journal of Environmental Health)",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "Universitas Airlangga",
+  "date": "Rolling",
+  "timeline": "~112 hari submit-publikasi",
+  "cost": "Konflik data: DOAJ no APC vs tercatat Rp1.500.000",
+  "web": "https://e-journal.unair.ac.id/JKL",
+  "submit": "https://e-journal.unair.ac.id/JKL",
+  "caveat": "SINTA 1 di profil SINTA (situs jurnal menyebut SINTA-2); konfirmasi APC ke editor sebelum submit.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://sinta.kemdiktisaintek.go.id/journals/profile/4030"
+ },
+ {
+  "name": "Indonesian Journal of Urban and Environmental Technology",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q2",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Trisakti",
+  "date": "Rolling",
+  "timeline": "2 edisi/tahun (Apr & Okt)",
+  "cost": "USD 440 (2025-2026); USD 850 mulai 1 Jan 2027",
+  "web": "http://e-journal.trisakti.ac.id/index.php/urbanenvirotech/homelama",
+  "submit": "http://e-journal.trisakti.ac.id/index.php/urbanenvirotech/homelama",
+  "caveat": "Scopus Q2, SINTA 2; pengumuman penutupan sementara submission — cek status terbaru.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "http://e-journal.trisakti.ac.id/index.php/urbanenvirotech/homelama"
+ },
+ {
+  "name": "HAYATI Journal of Biosciences",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "IPB University",
+  "date": "Rolling",
+  "timeline": "~24 minggu submit-publikasi",
+  "cost": "Rp3.500.000 / USD 300",
+  "web": "http://journal.ipb.ac.id/index.php/hayati",
+  "submit": "http://journal.ipb.ac.id/index.php/hayati",
+  "caveat": "Scopus Q3, SINTA 1 menurut portal IPB; APC tercatat Rp3-3,5 jt.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scimagojr.com/journalrank.php?country=ID&category=1101"
+ },
+ {
+  "name": "Indonesian Journal of Chemistry",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Gadjah Mada",
+  "date": "Rolling",
+  "timeline": "~5 minggu submit-publikasi",
+  "cost": "USD 300",
+  "web": "https://journal.ugm.ac.id/ijc/pages/view/indexing",
+  "submit": "https://journal.ugm.ac.id/ijc/pages/view/indexing",
+  "caveat": "Scopus Q3, SINTA 1, WoS-ESCI menurut halaman indexing resmi UGM.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.ugm.ac.id/ijc/pages/view/indexing"
+ },
+ {
+  "name": "CCS Chemistry",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Chinese Chemical Society",
+  "date": "Rolling",
+  "timeline": "~10 minggu submit-publikasi",
+  "cost": "Rp0 (no APC)",
+  "web": "https://www.chinesechemsoc.org/journal/ccschem",
+  "submit": "https://www.chinesechemsoc.org/journal/ccschem",
+  "caveat": "Kimia/material; WoS-ESCI Q1, selektif.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/ccs-chemistry-20965745/"
+ },
+ {
+  "name": "Chinese Journal of Population, Resources and Environment",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "KeAi Communications",
+  "date": "Rolling",
+  "timeline": "~20 minggu submit-publikasi",
+  "cost": "Rp0 (no APC)",
+  "web": "https://www.keaipublishing.com/en/journals/chinese-journal-of-population-resources-and-environment/",
+  "submit": "https://www.keaipublishing.com/en/journals/chinese-journal-of-population-resources-and-environment/",
+  "caveat": "Lingkungan/sumberdaya/pembangunan berkelanjutan; WoS-ESCI.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/chinese-journal-of-population-resources-and-environment-20969589/"
+ },
+ {
+  "name": "Perspectives in Ecology and Conservation",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Elsevier / Brazilian Association for Ecological Science and Conservation",
+  "date": "Rolling",
+  "timeline": "Submit-acceptance ~202 hari",
+  "cost": "Rp0 (didukung Boticário Group Foundation)",
+  "web": "https://www.sciencedirect.com/journal/perspectives-in-ecology-and-conservation",
+  "submit": "https://www.sciencedirect.com/journal/perspectives-in-ecology-and-conservation",
+  "caveat": "Ekologi/konservasi konseptual; tanpa biaya penulis menurut ScienceDirect.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scimagojr.com/journalvalue.php?category=2309&area=2300&order=est_apc&ord=desc"
+ },
+ {
+  "name": "Silva Fennica",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q2",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Finnish Society of Forest Science",
+  "date": "Rolling",
+  "timeline": "Review ~3 bulan",
+  "cost": "EUR 600 (upper-middle income, termasuk Indonesia)",
+  "web": "https://www.silvafennica.fi/",
+  "submit": "https://www.silvafennica.fi/",
+  "caveat": "Kehutanan; WoS-SCIE Q2; APC waiver hanya low/lower-middle income.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://metsatiede.org/en/publications/silva-fennica/"
+ },
+ {
+  "name": "iForest — Biogeosciences and Forestry",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "SISEF (Italia)",
+  "date": "Rolling",
+  "timeline": "Review >12 minggu",
+  "cost": "Rp0 (no APC)",
+  "web": "https://iforest.sisef.org/",
+  "submit": "https://iforest.sisef.org/",
+  "caveat": "Kehutanan/ekologi hutan; WoS-SCIE Q2 menurut situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://iforest.sisef.org/static/"
+ },
+ {
+  "name": "Ethnobotany Research and Applications",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Ilia State University (Georgia)",
+  "date": "Rolling",
+  "timeline": "Rolling; cek situs resmi",
+  "cost": "Rp0 (no APC)",
+  "web": "http://www.ethnobotanyjournal.org",
+  "submit": "http://www.ethnobotanyjournal.org",
+  "caveat": "Etnobotani/tanaman obat; Scopus Q1 kategori tertentu, Q2 Plant Science.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "http://www.ethnobotanyjournal.org"
+ },
+ {
+  "name": "Environmental Health Perspectives",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "American Chemical Society (ACS Publications)",
+  "date": "Rolling",
+  "timeline": "Median submit-acceptance ~146 hari",
+  "cost": "APC di-waive untuk submit s.d. akhir 2026",
+  "web": "https://connect.acspubs.org/Introducing-EHP",
+  "submit": "https://connect.acspubs.org/Introducing-EHP",
+  "caveat": "Kesehatan lingkungan/toksikologi; waiver APC hanya s.d. akhir 2026, setelah itu berbayar.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://connect.acspubs.org/Introducing-EHP"
+ },
+ {
+  "name": "Orbital — The Electronic Journal of Chemistry",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Universidade Federal de Mato Grosso do Sul (Brasil)",
+  "date": "Rolling",
+  "timeline": "~10 minggu submit-publikasi",
+  "cost": "Rp0 (Diamond OA)",
+  "web": "https://periodicos.ufms.br/index.php/orbital/about",
+  "submit": "https://periodicos.ufms.br/index.php/orbital/about/submissions",
+  "caveat": "Kimia/material; Scopus Q3-Q4, WoS-ESCI Q4.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://periodicos.ufms.br/index.php/orbital/about"
+ },
+ {
+  "name": "Jurnal Ilmu Pertanian Indonesia (JIPI)",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan",
+   "Unverified — Hati-hati"
+  ],
+  "q": "SINTA 2",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "IPB University",
+  "date": "Rolling",
+  "timeline": "~20 minggu submit-publikasi",
+  "cost": "Rp800.000 (WNI) / USD 75",
+  "web": "https://journal.ipb.ac.id/JIPI",
+  "submit": "https://journal.ipb.ac.id/JIPI",
+  "caveat": "SINTA 2 terverifikasi di situs resmi; klaim Google Scholar belum terverifikasi independen — hati-hati.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": false,
+  "index_source": "https://journal.ipb.ac.id/JIPI"
+ },
+ {
+  "name": "Indonesian Journal of Applied Physics (IJAP)",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "SINTA 1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Sebelas Maret (UNS)",
+  "date": "Rolling",
+  "timeline": "~12 minggu submit-publikasi",
+  "cost": "Rp1.500.000",
+  "web": "https://jurnal.uns.ac.id/ijap/about/submissions",
+  "submit": "https://jurnal.uns.ac.id/ijap/about/submissions",
+  "caveat": "Fisika terapan/material/geofisika; SINTA 1 + Google Scholar di profil SINTA; diskon 50% kolaborasi LN.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://sinta.kemdiktisaintek.go.id/journals/profile/1710"
+ },
+ {
+  "name": "ASEAN Journal of Science and Engineering (AJSE)",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Pendidikan Indonesia (UPI)",
+  "date": "Rolling",
+  "timeline": "Rolling; cek situs resmi",
+  "cost": "USD 1.000 mulai Jan 2027",
+  "web": "https://ajse.upi.edu/index.php/ajse/ArticleProcessingCharge",
+  "submit": "https://ajse.upi.edu/index.php/ajse/ArticleProcessingCharge",
+  "caveat": "Kimia/teknik kimia/material; Scopus Q1, APC naik Jan 2027.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scopus.com/sourceid/21101152131?origin=sourceInfo&zone=refpointrank"
+ },
+ {
+  "name": "Molekul",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q4",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Jenderal Soedirman",
+  "date": "Rolling",
+  "timeline": "Review ~4 minggu",
+  "cost": "Rp2.500.000 (Indonesia) / USD 250",
+  "web": "http://jos.unsoed.ac.id/index.php/jm/guidelines",
+  "submit": "http://jos.unsoed.ac.id/index.php/jm/guidelines",
+  "caveat": "Kimia/material/lingkungan; APC tercatat bervariasi Rp1,25-2,5 jt, pakai angka situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scimagojr.com/journalvalue.php?country=ID&order=publisher&ord=asc&category=1601"
+ },
+ {
+  "name": "Reinwardtia",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q4",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "BRIN Publishing",
+  "date": "Rolling",
+  "timeline": "~12 minggu submit-publikasi",
+  "cost": "Rp0 (Diamond OA)",
+  "web": "https://biologyjournal.brin.go.id/index.php/reinwardtia/about",
+  "submit": "https://biologyjournal.brin.go.id/index.php/reinwardtia/about",
+  "caveat": "Botani/taksonomi; Scopus Q4, SINTA 1 menurut situs resmi BRIN.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://biologyjournal.brin.go.id/index.php/reinwardtia/about"
+ }
+]

@@ -1,0 +1,1125 @@
+[
+ {
+  "name": "Ahkam: Jurnal Ilmu Syariah",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Syariah dan Hukum UIN Syarif Hidayatullah Jakarta",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Submit→terbit ±4 minggu (DOAJ)",
+  "cost": "Rp0 (diamond OA, DOAJ)",
+  "web": "http://journal.uinjkt.ac.id/index.php/ahkam/index",
+  "submit": "http://journal.uinjkt.ac.id/index.php/ahkam/index",
+  "caveat": "Q1 Religious Studies & Law; no APC menurut DOAJ. Cek ulang fee di OJS.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/ahkam-jurnal-ilmu-syariah-14124734.html"
+ },
+ {
+  "name": "Syariah: Jurnal Hukum dan Pemikiran",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Kalimantan",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Syariah UIN Antasari Banjarmasin",
+  "date": "2×/tahun (Jul & Des)",
+  "timeline": "Submit→terbit ±8 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://jurnal.uin-antasari.ac.id/index.php/syariah/",
+  "submit": "https://jurnal.uin-antasari.ac.id/index.php/syariah/",
+  "caveat": "Situs resmi mencantumkan Sinta 1, Scopus, Google Scholar, DOAJ.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://jurnal.uin-antasari.ac.id/index.php/syariah/"
+ },
+ {
+  "name": "Al-Istinbath: Jurnal Hukum Islam",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "IAIN Curup",
+  "date": "2×/tahun (Mei & Nov)",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://journal.iaincurup.ac.id/index.php/alistinbath",
+  "submit": "http://journal.iaincurup.ac.id/index.php/alistinbath",
+  "caveat": "Scopus Q1 menurut daftar diamond OA berbasis DOAJ/SCImago; situs resmi mencantumkan SINTA & Google Scholar.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "Al-Jami'ah: Journal of Islamic Studies",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Sunan Kalijaga Yogyakarta",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±6 minggu (DOAJ)",
+  "cost": "Rp0",
+  "web": "https://aljamiah.or.id/ajis/about",
+  "submit": "https://aljamiah.or.id/ajis/about",
+  "caveat": "Situs resmi: tidak memungut APC/submission fee. ESCI Q3, Scopus Q1.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/al-jamiah-journal-of-islamic-studies-0126012x.html"
+ },
+ {
+  "name": "Jurnal Studi Ilmu-ilmu Al-Qur'an dan Hadis",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Ushuluddin UIN Sunan Kalijaga",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±11 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://ejournal.uin-suka.ac.id/ushuluddin/alquran",
+  "submit": "http://ejournal.uin-suka.ac.id/ushuluddin/alquran",
+  "caveat": "Situs resmi: Citation Analysis Scopus | DOAJ | Sinta | Google Scholar.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "http://ejournal.uin-suka.ac.id/ushuluddin/alquran"
+ },
+ {
+  "name": "Al-Ahwal: Jurnal Hukum Keluarga Islam",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Sunan Kalijaga Yogyakarta",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Submit→terbit ±16 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://ejournal.uin-suka.ac.id/syariah/Ahwal",
+  "submit": "http://ejournal.uin-suka.ac.id/syariah/Ahwal",
+  "caveat": "Situs resmi: Sinta 1 sejak 2023, terindeks Scopus.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "http://ejournal.uin-suka.ac.id/syariah/Ahwal"
+ },
+ {
+  "name": "Mazahib: Jurnal Pemikiran Hukum Islam",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Kalimantan",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Syariah UIN Sultan Aji Muhammad Idris Samarinda",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±4 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://journal.uinsi.ac.id/index.php/mazahib/index",
+  "submit": "https://journal.uinsi.ac.id/index.php/mazahib/index",
+  "caveat": "Scopus Q1 & no APC menurut daftar diamond OA (DOAJ/SCImago).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "Nurani: Jurnal Kajian Syari'ah dan Masyarakat",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Syariah dan Hukum UIN Raden Fatah Palembang",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±4 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://jurnal.radenfatah.ac.id/index.php/Nurani",
+  "submit": "http://jurnal.radenfatah.ac.id/index.php/Nurani",
+  "caveat": "Situs resmi mencantumkan Scopus, Google Scholar, Sinta.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "http://jurnal.radenfatah.ac.id/index.php/Nurani"
+ },
+ {
+  "name": "Al-Ahkam: Jurnal Ilmu Syari'ah dan Hukum",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Syariah UIN Raden Mas Said Surakarta",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Submit→terbit ±20 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://ejournal.uinsaid.ac.id/index.php/al-ahkam/index",
+  "submit": "https://ejournal.uinsaid.ac.id/index.php/al-ahkam/index",
+  "caveat": "Scopus Q1 Religious Studies (Q3 Law) & no APC menurut DOAJ/SCImago; situs resmi mencantumkan Google Scholar.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "Jurnal Pendidikan Agama Islam",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Departemen Pendidikan Agama Islam UIN Sunan Kalijaga",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://ejournal.uin-suka.ac.id/tarbiyah/index.php/jpai",
+  "submit": "http://ejournal.uin-suka.ac.id/tarbiyah/index.php/jpai",
+  "caveat": "Scopus Q1 Religious Studies, no APC (DOAJ).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/jurnal-pendidikan-agama-islam-18295746.html"
+ },
+ {
+  "name": "Studia Islamika: Indonesian Journal for Islamic Studies",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora",
+   "Unverified — Hati-hati"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "PPIM UIN Syarif Hidayatullah Jakarta",
+  "date": "3×/tahun",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0",
+  "web": "http://journal.uinjkt.ac.id/index.php/studia-islamika",
+  "submit": "http://journal.uinjkt.ac.id/index.php/studia-islamika",
+  "caveat": "Scopus sejak 2015 menurut situs/jurnal; klaim WoS-ESCI & SINTA 1 dari promosi/agregator, belum terverifikasi sumber resmi — hati-hati.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "Qudus International Journal of Islamic Studies (QIJIS)",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Sunan Kudus (STAIN Kudus)",
+  "date": "Rolling",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0",
+  "web": "https://journal.iainkudus.ac.id/index.php/QIJIS/index",
+  "submit": "https://journal.iainkudus.ac.id/index.php/QIJIS/index",
+  "caveat": "Scopus Q1, no APC menurut publisher website via JournalCompass.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/qudus-international-journal-of-islamic-studies-23551895.html"
+ },
+ {
+  "name": "Journal of Indonesian Islam (JIIS)",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Pascasarjana UIN Sunan Ampel Surabaya",
+  "date": "Rolling",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp7.500.000/artikel",
+  "web": "https://jiis.uinsa.ac.id/index.php/JIIs/about/editorialPolicies",
+  "submit": "https://jiis.uinsa.ac.id/index.php/JIIs/about/editorialPolicies",
+  "caveat": "APC resmi di situs jurnal Rp7,5 jt setelah diterima; sebagian agregator lama menyebut gratis — pakai situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/journal-of-indonesian-islam-19786301.html"
+ },
+ {
+  "name": "Ulumuna: Journal of Islamic Studies",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Bali/Nusa Tenggara",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "UIN Mataram",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±22 minggu",
+  "cost": "Rp3.500.000/artikel",
+  "web": "https://ulumuna.or.id/index.php/ujis/about",
+  "submit": "https://ulumuna.or.id/index.php/ujis/about/submissions",
+  "caveat": "APC Rp3,5 jt sejak Vol.30 No.1 2026 menurut halaman submissions resmi; fast-track Rp1 jt opsional.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/ulumuna-14113457.html"
+ },
+ {
+  "name": "ADDIN: Media Dialektika Ilmu Islam",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora",
+   "Unverified — Hati-hati"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "IAIN/UIN Sunan Kudus",
+  "date": "2×/tahun",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0",
+  "web": "https://journal.uinsuku.ac.id/index.php/Addin",
+  "submit": "https://journal.uinsuku.ac.id/index.php/Addin",
+  "caveat": "SINTA 1 & gratis terkonfirmasi situs resmi; klaim Scopus Q1 dari flyer promosi, belum ada bukti Scopus resmi — hati-hati.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "Jurisdictie: Jurnal Hukum dan Syariah",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora",
+   "Unverified — Hati-hati"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Maulana Malik Ibrahim Malang",
+  "date": "Rolling",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0 (menurut agregator)",
+  "web": "https://ejournal.uin-malang.ac.id/index.php/jurisdictie/article/download/4107/5565",
+  "submit": "https://ejournal.uin-malang.ac.id/index.php/jurisdictie/article/download/4107/5565",
+  "caveat": "Scopus Q1/SINTA & no APC hanya dari agregator Publiora; verifikasi di OJS/SINTA sebelum submit — hati-hati.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": false,
+  "index_source": "https://publiora.id/journals/jurisdictie-jurnal-hukum-dan-syariah-245"
+ },
+ {
+  "name": "Jurnal Ilmiah Islam Futura",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Ar-Raniry Banda Aceh",
+  "date": "Rolling",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0",
+  "web": "https://jurnal.ar-raniry.ac.id/islamfutura",
+  "submit": "https://jurnal.ar-raniry.ac.id/islamfutura",
+  "caveat": "Scopus resmi (coverage 2019–2026), SINTA 1 2023–2027 menurut situs jurnal; no APC menurut homepage.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scopus.com/sourceid/21101107566?origin=sourceInfo&zone=refpointrank"
+ },
+ {
+  "name": "International Journal of Islamic Thought",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universiti Kebangsaan Malaysia",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "USD 200",
+  "web": "http://www.ukm.my/ijit",
+  "submit": "http://www.ukm.my/ijit",
+  "caveat": "Scopus Q1 Arts & Humanities (Q2 Social Sciences), WoS-ESCI; processing fee USD200.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/international-journal-of-islamic-thought-22321314/"
+ },
+ {
+  "name": "Journal of Islamic Studies",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Oxford University Press / Oxford Centre for Islamic Studies",
+  "date": "Rolling",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0 jalur subscription (OA opsional ±USD4.026)",
+  "web": "https://academic.oup.com/jis",
+  "submit": "https://academic.oup.com/jis/pages/General_Instructions",
+  "caveat": "Scopus Q1, WoS-AHCI. Gratis via jalur standar; OA berbayar mahal.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/journal-of-islamic-studies-09552340/"
+ },
+ {
+  "name": "Wacana: Journal of the Humanities of Indonesia",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Ilmu Pengetahuan Budaya Universitas Indonesia",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±21 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://scholarhub.ui.ac.id/wacana/",
+  "submit": "https://scholarhub.ui.ac.id/wacana/",
+  "caveat": "Situs resmi: Sinta 1 dan Scopus Q2.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://scholarhub.ui.ac.id/wacana/"
+ },
+ {
+  "name": "De Jure: Jurnal Hukum dan Syar'iah",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Fakultas Syariah UIN Maulana Malik Ibrahim Malang",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp5.500.000/artikel",
+  "web": "https://ejournal.uin-malang.ac.id/index.php/syariah/pages/view/apc",
+  "submit": "https://ejournal.uin-malang.ac.id/index.php/syariah/pages/view/apc",
+  "caveat": "Scopus resmi Q1, SINTA 1; APC Rp5,5 jt sejak Vol.17 No.2 2025.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scopus.com/sourceid/21101198446?origin=sourceInfo&zone=refpointrank"
+ },
+ {
+  "name": "Al-Ihkam: Jurnal Hukum dan Pranata Sosial",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Fakultas Syariah UIN Madura",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp7.500.000/artikel",
+  "web": "https://ejournal.uinmadura.ac.id/index.php/alihkam/article_processing_charges",
+  "submit": "https://ejournal.uinmadura.ac.id/index.php/alihkam/article_processing_charges",
+  "caveat": "Scopus Q1 & SINTA 1 menurut agregator berbasis SINTA/DOAJ; APC resmi Rp7,5 jt di situs jurnal.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://publiora.id/journals/al-ihkam-jurnal-hukum-dan-pranata-sosial-1614"
+ },
+ {
+  "name": "International Journal of Islamic Khazanah",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q4",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Sunan Gunung Djati Bandung",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±10 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://journal.uinsgd.ac.id/index.php/ijik/announcement/view/121",
+  "submit": "https://journal.uinsgd.ac.id/index.php/ijik/announcement/view/121",
+  "caveat": "Diterima Scopus Nov 2025 menurut pengumuman resmi jurnal; Q4 SCImago, no APC (DOAJ).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "Jurnal Konstitusi",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Mahkamah Konstitusi RI",
+  "date": "4×/tahun",
+  "timeline": "Submit→terbit ±11 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://jurnalkonstitusi.mkri.id/index.php/jk/index",
+  "submit": "https://jurnalkonstitusi.mkri.id/index.php/jk/index",
+  "caveat": "Situs resmi: SINTA 1 (2024–2027), terindeks Scopus; acceptance rate ±3%.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://jurnalkonstitusi.mkri.id/index.php/jk/index"
+ },
+ {
+  "name": "Hasanuddin Law Review",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Sulawesi",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Universitas Hasanuddin",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://pasca.unhas.ac.id/ojs/index.php/halrev",
+  "submit": "http://pasca.unhas.ac.id/ojs/index.php/halrev",
+  "caveat": "Scopus Q1 Law, no APC (DOAJ). Sedang migrasi ke Digital Commons Elsevier — cek platform submit terbaru.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/hasanuddin-law-review-24429880.html"
+ },
+ {
+  "name": "Brawijaya Law Journal",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Brawijaya",
+  "date": "2×/tahun (Apr & Okt)",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://lawjournal.ub.ac.id/index.php/law",
+  "submit": "http://lawjournal.ub.ac.id/index.php/law",
+  "caveat": "Situs resmi: terindeks SCOPUS, DOAJ, Google Scholar, SINTA.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "http://lawjournal.ub.ac.id/index.php/law"
+ },
+ {
+  "name": "Sriwijaya Law Review",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Sriwijaya",
+  "date": "2×/tahun (Jan & Jul)",
+  "timeline": "Submit→terbit ±8 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://journal.fh.unsri.ac.id/index.php/sriwijayalawreview/index",
+  "submit": "http://journal.fh.unsri.ac.id/index.php/sriwijayalawreview/index",
+  "caveat": "Situs resmi: Indexed by SCOPUS | DOAJ | Sinta | Google Scholar.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "http://journal.fh.unsri.ac.id/index.php/sriwijayalawreview/index"
+ },
+ {
+  "name": "Yuridika",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Universitas Airlangga",
+  "date": "3×/tahun",
+  "timeline": "Submit→terbit ±4 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://e-journal.unair.ac.id/YDK",
+  "submit": "https://e-journal.unair.ac.id/YDK",
+  "caveat": "Situs resmi: SINTA 1, diterima Scopus 3 Mar 2023.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://e-journal.unair.ac.id/YDK"
+ },
+ {
+  "name": "Mimbar Hukum",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Gadjah Mada",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Submit→terbit ±4 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://jurnal.ugm.ac.id/v3/MH",
+  "submit": "https://jurnal.ugm.ac.id/v3/MH",
+  "caveat": "Scopus Q2 & no APC menurut daftar diamond OA (DOAJ/SCImago).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "The Indonesian Journal of Socio-Legal Studies",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Indonesia",
+  "date": "2×/tahun (Mar & Sep)",
+  "timeline": "Submit→terbit ±8 minggu",
+  "cost": "Rp0",
+  "web": "https://scholarhub.ui.ac.id/ijsls/",
+  "submit": "https://scholarhub.ui.ac.id/ijsls/",
+  "caveat": "Situs resmi: APC Free, Scopus Q2.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://scholarhub.ui.ac.id/ijsls/"
+ },
+ {
+  "name": "Indonesian Journal of International Law",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q3",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Indonesia",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±20 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://scholarhub.ui.ac.id/ijil/",
+  "submit": "https://scholarhub.ui.ac.id/ijil/",
+  "caveat": "Situs resmi: sejak 2022 terindeks Scopus dan SINTA 1.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://scholarhub.ui.ac.id/ijil/"
+ },
+ {
+  "name": "Human Rights in the Global South",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q3",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Serikat Pengajar HAM Indonesia (SEPAHAM)",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://journal.sepaham.or.id/index.php/HRGS/index",
+  "submit": "https://journal.sepaham.or.id/index.php/HRGS/index",
+  "caveat": "Scopus Q3 & no APC menurut daftar diamond OA (DOAJ/SCImago).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "Administrative and Environmental Law Review",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q3",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Lampung",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±24 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://jurnal.fh.unila.ac.id/index.php/aelr",
+  "submit": "https://jurnal.fh.unila.ac.id/index.php/aelr",
+  "caveat": "Situs resmi menampilkan logo Scopus/DOAJ/SINTA/Google Scholar.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://jurnal.fh.unila.ac.id/index.php/aelr"
+ },
+ {
+  "name": "Lampung Journal of International Law",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q4",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Lampung",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±24 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://jurnal.fh.unila.ac.id/index.php/lajil",
+  "submit": "https://jurnal.fh.unila.ac.id/index.php/lajil",
+  "caveat": "Scopus Q4 & no APC menurut daftar diamond OA (DOAJ/SCImago).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "Indonesia Private Law Review",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q4",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Lampung",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±24 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://jurnal.fh.unila.ac.id/index.php/iplr",
+  "submit": "https://jurnal.fh.unila.ac.id/index.php/iplr",
+  "caveat": "Situs resmi menampilkan logo Scopus/Google Scholar/DOAJ/SINTA.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://jurnal.fh.unila.ac.id/index.php/iplr"
+ },
+ {
+  "name": "Legality: Jurnal Ilmiah Hukum",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "Fakultas Hukum Universitas Muhammadiyah Malang",
+  "date": "2×/tahun (Mar & Sep)",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0 menurut agregator; cek OJS",
+  "web": "https://ejournal.umm.ac.id/index.php/legality",
+  "submit": "https://ejournal.umm.ac.id/index.php/legality",
+  "caveat": "Situs resmi: Scopus, Google Scholar, SINTA 1. APC tidak tercantum di hasil pencarian; acceptance rate ±2%.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://ejournal.umm.ac.id/index.php/legality"
+ },
+ {
+  "name": "AJIL Unbound",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Cambridge University Press / ASIL",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±8 minggu",
+  "cost": "Rp0",
+  "web": "https://www.cambridge.org/core/journals/american-journal-of-international-law/information/ajil-unbound-open-access-information",
+  "submit": "https://www.cambridge.org/core/journals/american-journal-of-international-law/information/ajil-unbound-open-access-information",
+  "caveat": "Scopus Q1, WoS-ESCI; APC tidak pernah dibebankan (Cambridge). Hanya proposal simposium, bukan artikel individual unsolicited.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/ajil-unbound-23987723/"
+ },
+ {
+  "name": "International Journal for Crime, Justice and Social Democracy",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Queensland University of Technology, Australia",
+  "date": "Rolling",
+  "timeline": "Peer review ±6–8 minggu",
+  "cost": "Rp0",
+  "web": "https://www.crimejusticejournal.com/about",
+  "submit": "https://www.crimejusticejournal.com/about/submissions",
+  "caveat": "Scopus Q1 Law, WoS-ESCI; situs resmi: no APCs.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/international-journal-for-crime-justice-and-social-democracy-22027998/"
+ },
+ {
+  "name": "Journal of Law and Political Economy",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UC Berkeley School of Law / eScholarship",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±52 minggu",
+  "cost": "Rp0",
+  "web": "https://escholarship.org/uc/lawandpoliticaleconomy",
+  "submit": "https://escholarship.org/uc/lawandpoliticaleconomy",
+  "caveat": "Scopus Q1 Law, no APC menurut DOAJ via VU guide; single-submission policy.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalpublishingguide.vu.nl/WebQuery/vubrowser/91776"
+ },
+ {
+  "name": "Volksgeist: Jurnal Ilmu Hukum dan Konstitusi",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Fakultas Syariah UIN Saifuddin Zuhri Purwokerto",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Submit→terbit ±4 minggu",
+  "cost": "Rp650.000/artikel",
+  "web": "https://ejournal.uinsaizu.ac.id/index.php/volksgeist",
+  "submit": "https://ejournal.uinsaizu.ac.id/index.php/volksgeist",
+  "caveat": "Scopus resmi Q1, SINTA 1 menurut situs jurnal; APC Rp650 rb (DOAJ) — murah.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scopus.com/sourceid/21101176851?origin=sourceInfo&zone=refpointrank"
+ },
+ {
+  "name": "Lex Scientia Law Review",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Fakultas Hukum Universitas Negeri Semarang",
+  "date": "2×/tahun (Mei & Nov)",
+  "timeline": "Submit→terbit ±24 minggu",
+  "cost": "Rp5.000.000/artikel",
+  "web": "https://journal.unnes.ac.id/journals/lslr",
+  "submit": "https://journal.unnes.ac.id/journals/lslr",
+  "caveat": "Situs resmi: indexing GARUDA, SINTA, DOAJ, SCOPUS; APC Rp5 jt (DOAJ). Q1 CiteScore Law, Q2 SJR.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.unnes.ac.id/journals/lslr"
+ },
+ {
+  "name": "Yustisia",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Fakultas Hukum Universitas Sebelas Maret",
+  "date": "3×/tahun (Apr, Agu, Des)",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "USD 200 / Rp1.500.000",
+  "web": "https://jurnal.uns.ac.id/yustisia/pages/view/citedness",
+  "submit": "https://jurnal.uns.ac.id/yustisia/pages/view/citedness",
+  "caveat": "Scopus Q1 Law (CiteScore), Q2 SJR; APC USD200 menurut publisher/DOAJ.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/yustisia-08520941.html"
+ },
+ {
+  "name": "Jurnal Ilmu Sosial dan Ilmu Politik (JSP)",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q2",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "FISIPOL Universitas Gadjah Mada",
+  "date": "3×/tahun (Mar, Jul, Nov)",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp1.000.000/artikel",
+  "web": "https://fisipol.ugm.ac.id/en/fisipols-jsp-is-now-internationally-indexed/",
+  "submit": "https://fisipol.ugm.ac.id/en/fisipols-jsp-is-now-internationally-indexed/",
+  "caveat": "Scopus Q2 Sociology & Political Science; APC Rp1 jt (DOAJ). Web resmi jurnal via jurnal.ugm.ac.id/jsp (tercantum di situs UGM).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalindexes.com/jurnal-ilmu-sosial-dan-ilmu-politik-14104946/"
+ }
+]

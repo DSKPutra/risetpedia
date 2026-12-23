@@ -1,0 +1,3927 @@
+[
+ {
+  "name": "Medical Journal of Indonesia",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": "Scopus Q3",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Faculty of Medicine, Universitas Indonesia",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "USD 300-400 (pihak ketiga)",
+  "web": "http://mji.ui.ac.id/journal/index.php/mji/aboutbrief",
+  "submit": "http://mji.ui.ac.id/journal/index.php/mji/aboutbrief",
+  "caveat": "Scopus/ESCI-WoS/SINTA dinyatakan dokumen resmi jurnal; kuartil CiteScore Q3 (SJR Q4). Tanpa submission fee, publication fee bila diterima; nominal pihak ketiga, verifikasi ulang.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://mji.ui.ac.id/journal/index.php/mji/article/download/8880/2824/75021"
+ },
+ {
+  "name": "Acta Medica Indonesiana",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "Indonesian Society of Internal Medicine",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Belum diketahui — cek situs resmi",
+  "web": "https://www.actamedindones.org/index.php/ijim/about",
+  "submit": "https://www.actamedindones.org/index.php/ijim/about",
+  "caveat": "Situs resmi: PubMed/MEDLINE, Scopus, ESCI WoS, SINTA 1. Kuartil tidak konsisten antar kategori; APC belum ditemukan.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "PubMed",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.actamedindones.org/index.php/ijim/about"
+ },
+ {
+  "name": "Indonesian Journal of Health Administration (JAKI)",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Airlangga",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "APC berlaku mulai submit 1 Aug 2026, nominal belum ditemukan",
+  "web": "https://e-journal.unair.ac.id/JAKI/announcement",
+  "submit": "https://e-journal.unair.ac.id/JAKI/announcement",
+  "caveat": "Pengumuman resmi: Scopus sejak 31 Dec 2022, SINTA-1. Dulu gratis; APC untuk manuskrip diterima mulai submit 1 Aug 2026.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://e-journal.unair.ac.id/JAKI/announcement"
+ },
+ {
+  "name": "The Indonesian Journal of Public Health",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan",
+   "Unverified — Hati-hati"
+  ],
+  "q": "Scopus Q4",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Airlangga",
+  "date": "Rolling",
+  "timeline": "Terbit 3x/tahun (Apr, Agu, Des)",
+  "cost": "Rp1.250.000 (DOAJ/pihak ketiga)",
+  "web": "https://e-journal.unair.ac.id/IJPH/gateway/plugin/WebFeedGatewayPlugin/rss2",
+  "submit": "https://e-journal.unair.ac.id/IJPH/gateway/plugin/WebFeedGatewayPlugin/rss2",
+  "caveat": "UNVERIFIED: klaim Scopus Q4 hanya pihak ketiga; situs resmi yang ditemukan hanya menyebut SINTA2/DOAJ. Cek Scopus sebelum submit.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "SINTA"
+  ],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "Kesmas: Jurnal Kesehatan Masyarakat Nasional",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": "Scopus Q3",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Faculty of Public Health, Universitas Indonesia",
+  "date": "Rolling",
+  "timeline": "Estimasi submit-publikasi 60-90 hari; kuartalan",
+  "cost": "USD 350 + pajak 11%",
+  "web": "https://scholarhub.ui.ac.id/kesmas/",
+  "submit": "https://scholarhub.ui.ac.id/kesmas/",
+  "caveat": "Situs resmi: SINTA-1, Scopus sejak 2016, Q3 menurut FKM UI. APC USD 350 di luar pajak/proofreading (USD 250 staf FKM UI).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://scholarhub.ui.ac.id/kesmas/about.html"
+ },
+ {
+  "name": "Indonesian Journal of Pharmacy",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": "Scopus Q2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Faculty of Pharmacy, Universitas Gadjah Mada",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "USD 320",
+  "web": "https://journal.ugm.ac.id/v3/IJP/1",
+  "submit": "https://journal.ugm.ac.id/v3/IJP/about/submissions",
+  "caveat": "Situs resmi: Scopus sejak 2018. Kuartil CiteScore Q2 pihak ketiga (SJR Q3). APC USD 320 untuk manuskrip diterima mulai Mei 2025.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.ugm.ac.id/v3/IJP/about/submissions"
+ },
+ {
+  "name": "Jurnal Keperawatan Padjadjaran",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": "Scopus Q4",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Faculty of Nursing, Universitas Padjadjaran",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "USD 250",
+  "web": "https://jkp.fkep.unpad.ac.id/index.php/jkp/announcement",
+  "submit": "https://jkp.fkep.unpad.ac.id/index.php/jkp/announcement",
+  "caveat": "Pengumuman resmi terindeks Scopus (Q4 pihak ketiga). APC naik USD 200 menjadi USD 250 mulai Issue 14 No.3 Dec 2026.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://jkp.fkep.unpad.ac.id/index.php/jkp/announcement"
+ },
+ {
+  "name": "Althea Medical Journal",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": "Scopus Q4",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "Faculty of Medicine, Universitas Padjadjaran",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Belum diketahui — cek situs resmi",
+  "web": "https://journal.fk.unpad.ac.id/index.php/amj/index",
+  "submit": "https://journal.fk.unpad.ac.id/index.php/amj/index",
+  "caveat": "Situs resmi: SINTA 2, DOAJ, Scopus (Q4 pihak ketiga). Sejak Mar 2024 fokus aging/wellness/kardiovaskular/kanker/imun/muskuloskeletal. APC belum ditemukan.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.fk.unpad.ac.id/index.php/amj/index"
+ },
+ {
+  "name": "Paediatrica Indonesiana",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "Indonesian Pediatric Society",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Belum diketahui — cek situs resmi",
+  "web": "https://paediatricaindonesiana.org/index.php/paediatrica-indonesiana",
+  "submit": "https://paediatricaindonesiana.org/index.php/paediatrica-indonesiana",
+  "caveat": "Situs resmi: Scopus, Clarivate ESCI/WoS, Google Scholar. Kuartil dan APC belum ditemukan.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://paediatricaindonesiana.org/index.php/paediatrica-indonesiana"
+ },
+ {
+  "name": "Indonesian Journal of Clinical Pathology and Medical Laboratory",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": "Scopus Q4",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Indonesian Association of Clinical Pathology and Laboratory Medicine",
+  "date": "Rolling",
+  "timeline": "Terbit 3x/tahun (Mar, Jul, Nov)",
+  "cost": "Rp2.000.000 (pihak ketiga)",
+  "web": "http://indonesianjournalofclinicalpathology.org/index.php/patologi/index",
+  "submit": "http://indonesianjournalofclinicalpathology.org/index.php/patologi/index",
+  "caveat": "Situs resmi mengumumkan diterima Scopus Jan 2024; halaman Scopus coverage 2020-2026, Q4/SINTA 2 pihak ketiga. APC Rp2 jt pihak ketiga, verifikasi ulang.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scopus.com/sourceid/21101209913?origin=sourceInfo&zone=refpointrank"
+ },
+ {
+  "name": "Media Kesehatan Masyarakat Indonesia (MKMI)",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": "Scopus Q4",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Faculty of Public Health, Hasanuddin University",
+  "date": "Rolling",
+  "timeline": "Kuartalan",
+  "cost": "USD 250",
+  "web": "https://scholarhub.unhas.ac.id/mkmi/about.html",
+  "submit": "https://scholarhub.unhas.ac.id/mkmi/about.html",
+  "caveat": "Situs resmi: Scopus 2023, SINTA 1 sejak 2024, APC USD 250. Q4 pihak ketiga.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://scholarhub.unhas.ac.id/mkmi/about.html"
+ },
+ {
+  "name": "The Indonesian Journal of Occupational Safety and Health (IJOSH)",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": "Scopus Q3",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Airlangga",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "APC ada, nominal belum ditemukan",
+  "web": "https://e-journal.unair.ac.id/IJOSH/announcement",
+  "submit": "https://e-journal.unair.ac.id/IJOSH/announcement",
+  "caveat": "Pengumuman resmi diterima Scopus 14 Oct 2023, SINTA 2. CiteScore Q3 pihak ketiga (SJR Q4).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://e-journal.unair.ac.id/IJOSH/announcement/view/912"
+ },
+ {
+  "name": "Bulletin of the World Health Organization",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": null,
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "World Health Organization",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Rp0",
+  "web": "https://www.who.int/publications/journals/bulletin",
+  "submit": "https://www.who.int/publications/journals/bulletin/contributors/guidelines-for-contributors",
+  "caveat": "WHO resmi: fully open access, tanpa APC, terindeks WoS dan MEDLINE. Klaim Scopus Q1 pihak ketiga tidak dimasukkan.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "WoS",
+   "PubMed"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.who.int/publications/journals/bulletin/about"
+ },
+ {
+  "name": "Eastern Mediterranean Health Journal",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": "Scopus Q2",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "WHO Regional Office for the Eastern Mediterranean",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Belum diketahui — cek situs resmi",
+  "web": "https://www.emro.who.int/emh-journal/eastern-mediterranean-health-journal/about-the-journal.html",
+  "submit": "https://www.emro.who.int/emh-journal/eastern-mediterranean-health-journal/about-the-journal.html",
+  "caveat": "WHO EMRO resmi: MEDLINE/PubMed, SCIE/SSCI WoS, Scopus (Q2 pihak ketiga). APC belum ditemukan, jangan asumsikan gratis.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "PubMed"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.emro.who.int/emh-journal/authors/publication-information.html"
+ },
+ {
+  "name": "Journal of Korean Medical Science",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": "Scopus Q1",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Korean Academy of Medical Sciences",
+  "date": "Rolling",
+  "timeline": "Acceptance rate 2025: 8,9%",
+  "cost": "KRW 900.000",
+  "web": "https://pc.jkms.org/",
+  "submit": "https://pc.jkms.org/",
+  "caveat": "Dokumen resmi jurnal: MEDLINE/PubMed, WoS SCIE, Scopus. Q1 dan APC KRW 900rb pihak ketiga.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "PubMed",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://jkms.org/src/JKMS-Aims-202605.pdf"
+ },
+ {
+  "name": "Singapore Medical Journal",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "Singapore Medical Association / Wolters Kluwer Medknow",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Belum diketahui; APC pernah di-waive untuk anggota SMA",
+  "web": "https://www.sma.org.sg/news/2022/December/Highlights-from-the-Honorary-Secretary-83",
+  "submit": "https://www.sma.org.sg/news/2022/December/Highlights-from-the-Honorary-Secretary-83",
+  "caveat": "NLM Catalog: di MEDLINE sejak 1965. Klaim Scopus/WoS/no APC pihak ketiga belum dimasukkan sebagai terverifikasi. Bulanan.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "PubMed"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.ncbi.nlm.nih.gov/nlmcatalog?term=\"Singapore%20Med%20J\"[Title%20Abbreviation]"
+ },
+ {
+  "name": "Cureus: Journal of Medical Science",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Online",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "Springer Nature / Cureus Inc.",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Gratis bersyarat; editing berbayar dapat diwajibkan (pihak ketiga ~USD 385-400)",
+  "web": "https://www.cureus.com/faq",
+  "submit": "https://www.cureus.com/faq",
+  "caveat": "FAQ resmi: PubMed Central/PubMed/Google Scholar; TIDAK terindeks WoS saat ini dan tidak di Scopus. Gratis hanya bila syarat terpenuhi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "PubMed",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.cureus.com/faq"
+ },
+ {
+  "name": "BMJ Evidence-Based Medicine",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "BMJ",
+  "date": "Rolling",
+  "timeline": "Bimonthly",
+  "cost": "Model subscription/hybrid; APC OA belum ditemukan",
+  "web": "https://ebm.bmj.com/pages/about",
+  "submit": "https://ebm.bmj.com/pages/about",
+  "caveat": "BMJ resmi: WoS SCIE/ESCI, MEDLINE, Scopus. Subscription dengan opsi hybrid OA; biaya rute subscription cek situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "PubMed",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://ebm.bmj.com/pages/about"
+ },
+ {
+  "name": "PLOS Medicine",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": "Scopus Q1",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "Public Library of Science",
+  "date": "Rolling",
+  "timeline": "Acceptance-publikasi ~6 minggu",
+  "cost": "Tanpa APC via CAP untuk institusi anggota; non-member dikenai fee (nominal belum ditemukan)",
+  "web": "https://journals.plos.org/plosmedicine/s/journal-information",
+  "submit": "https://journals.plos.org/plosmedicine/s/submission-guidelines",
+  "caveat": "PLOS resmi: PubMed, Scopus, WoS, MEDLINE. Model Community Action Publishing menggantikan APC; cek status institusi. Q1 pihak ketiga.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "PubMed",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://journals.plos.org/plosmedicine/s/journal-information"
+ },
+ {
+  "name": "Malaysian Family Physician",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": "Scopus Q2",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Academy of Family Physicians of Malaysia",
+  "date": "Rolling",
+  "timeline": "Continuous publication sejak Jan 2023",
+  "cost": "Rp0 (diamond OA, pihak ketiga mengutip situs resmi)",
+  "web": "https://e-mfp.org/about-us/",
+  "submit": "https://e-mfp.org/about-us/",
+  "caveat": "Situs resmi: WoS ESCI, Scopus, PubMed Central, Google Scholar. CiteScore Q2 pihak ketiga (SJR Q3). Tanpa publication fee menurut pihak ketiga/DOAJ — verifikasi ulang sebelum submit.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "PubMed",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://e-mfp.org/about-us/"
+ },
+ {
+  "name": "Hong Kong Medical Journal",
+  "type": "Jurnal",
+  "fields": [
+   "Kedokteran, Farmasi & Kesehatan"
+  ],
+  "q": "Scopus Q2",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Hong Kong Academy of Medicine Press",
+  "date": "Rolling",
+  "timeline": "Bimonthly; ~10 minggu submit-publikasi (pihak ketiga)",
+  "cost": "Rp0",
+  "web": "https://www.hkmj.org/overview",
+  "submit": "https://www.hkamedtrack.org/hkmj/guide_for_author",
+  "caveat": "Situs resmi: MEDLINE, SCIE WoS, Scopus. Panduan penulis resmi: tanpa submission/page charges (warna cetak berbayar). CiteScore Q2 pihak ketiga (SJR Q3).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "PubMed"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.hkmj.org/overview"
+ },
+ {
+  "name": "Psikohumaniora: Jurnal Penelitian Psikologi",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Faculty of Psychology and Health, UIN Walisongo Semarang",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Rp7.500.000 (Vol.11/2026); Rp10.000.000 mulai Vol.12/2027",
+  "web": "https://journal.walisongo.ac.id/index.php/psikohumaniora",
+  "submit": "https://journal.walisongo.ac.id/index.php/Psikohumaniora/about/submissions",
+  "caveat": "Situs resmi: Scopus sejak diterima 17 Mar 2022 (Source-ID 21101090010), SINTA 1. APC resmi terbaru di luar proofreading; halaman submit lama menyebut angka lebih rendah.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.walisongo.ac.id/index.php/Psikohumaniora/about/"
+ },
+ {
+  "name": "Jurnal Pengukuran Psikologi dan Pendidikan Indonesia (JP3I)",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi"
+  ],
+  "q": "Scopus Q4",
+  "free": 1,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Syarif Hidayatullah Jakarta",
+  "date": "Rolling",
+  "timeline": "~16 minggu (pihak ketiga)",
+  "cost": "Rp0 (diamond OA/DOAJ)",
+  "web": "https://journal.uinjkt.ac.id/index.php/jp3i/article/download/i/pdf",
+  "submit": "https://journal.uinjkt.ac.id/index.php/jp3i/article/download/i/pdf",
+  "caveat": "Halaman Scopus: coverage 2019-2026, CiteScore 0,7 Q4. SINTA 1 dan tanpa APC menurut editorial jurnal/DOAJ pihak ketiga — verifikasi ulang. Fokus psikometri/pengukuran.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scopus.com/sourceid/21101146415?origin=sourceInfo&zone=refpointrank"
+ },
+ {
+  "name": "Jurnal Psikologi (Universitas Gadjah Mada)",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi",
+   "Unverified — Hati-hati"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Faculty of Psychology, Universitas Gadjah Mada",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Rp1.500.000 (pihak ketiga/DOAJ)",
+  "web": "https://journal.ugm.ac.id/jpsi",
+  "submit": "https://journal.ugm.ac.id/jpsi",
+  "caveat": "UNVERIFIED untuk Scopus/PsycINFO: situs resmi menyebut SINTA 2, ACI, DOAJ, Dimensions; klaim Scopus/PsycINFO bertentangan antar pihak ketiga.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "SINTA"
+  ],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "Humanitas: Indonesian Psychological Journal",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi",
+   "Unverified — Hati-hati"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Ahmad Dahlan",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "USD 100 (pihak ketiga)",
+  "web": "http://journal1.uad.ac.id/index.php/Humanitas/index",
+  "submit": "http://journal1.uad.ac.id/index.php/Humanitas/index",
+  "caveat": "UNVERIFIED: situs resmi hanya DOAJ/Dimensions/Google Scholar/SINTA/Garuda, tanpa Scopus/WoS/PsycINFO.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "ANIMA Indonesian Psychological Journal",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi",
+   "Unverified — Hati-hati"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "Faculty of Psychology, Universitas Surabaya",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Belum diketahui — cek situs resmi",
+  "web": "https://journal.ubaya.ac.id/index.php/jpa/editorial-board",
+  "submit": "https://journal.ubaya.ac.id/index.php/jpa/editorial-board",
+  "caveat": "UNVERIFIED: bukti ditemukan SINTA 2 dan halaman citedness in Scopus, bukan pernyataan terindeks Scopus/WoS/PsycINFO.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "SINTA"
+  ],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "Psychological Bulletin",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "American Psychological Association",
+  "date": "Rolling",
+  "timeline": "Bulanan; rata-rata first decision 42 hari",
+  "cost": "Belum diketahui; open access offered",
+  "web": "http://www.apa.org/pubs/journals/bul",
+  "submit": "https://www.apa.org/pubs/journals/bul/submit",
+  "caveat": "Record APA PsycNet menunjukkan PsycINFO. Hanya sintesis riset/meta-analisis. APC belum ditemukan.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "PsycINFO"
+  ],
+  "index_verified": true,
+  "index_source": "https://psycnet.apa.org/record/2028-64654-004"
+ },
+ {
+  "name": "American Psychologist",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "American Psychological Association",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Belum diketahui; open access offered",
+  "web": "http://www.apa.org/pubs/journals/amp",
+  "submit": "https://www.apa.org/pubs/journals/amp/submit",
+  "caveat": "Record APA PsycNet menunjukkan PsycINFO; situs resmi APA impact factor 6,6. APC belum ditemukan.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "PsycINFO"
+  ],
+  "index_verified": true,
+  "index_source": "https://psycnet.apa.org/record/2023-93500-001"
+ },
+ {
+  "name": "Journal of Personality and Social Psychology",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "American Psychological Association",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Belum diketahui — cek situs resmi APA",
+  "web": "https://psycnet.apa.org/record/2022-26668-001",
+  "submit": "https://psycnet.apa.org/record/2022-26668-001",
+  "caveat": "Record PsycINFO APA untuk artikel jurnal ini (2022). Web yang ditemukan adalah record PsycNet, bukan halaman submit; cari halaman APA sebelum submit.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "PsycINFO"
+  ],
+  "index_verified": true,
+  "index_source": "https://psycnet.apa.org/record/2022-26668-001"
+ },
+ {
+  "name": "Frontiers in Psychology",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Frontiers Media",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "CHF 3.150 (pihak ketiga mengutip situs resmi)",
+  "web": "https://www.frontiersin.org/journals/psychology/about",
+  "submit": "https://www.frontiersin.org/journals/psychology/about",
+  "caveat": "Situs resmi: Scopus, WoS SSCI, PsycINFO, PubMed/PMC. Kuartil tidak dinyatakan di snippet resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "PsycINFO",
+   "PubMed"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.frontiersin.org/journals/psychology/about"
+ },
+ {
+  "name": "BMC Psychology",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "BioMed Central / Springer Nature",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "APC OA, nominal belum ditemukan",
+  "web": "https://link.springer.com/journal/40359?error=cookies_not_supported&code=c8288630-3ed3-4376-9406-20003875ad5c",
+  "submit": "https://link.springer.com/journal/40359?error=cookies_not_supported&code=c8288630-3ed3-4376-9406-20003875ad5c",
+  "caveat": "Springer Nature resmi: PsycINFO, Scopus, SSCI WoS. URL resmi ditemukan dengan parameter cookie; APC cek situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "PsycINFO"
+  ],
+  "index_verified": true,
+  "index_source": "https://link.springer.com/journal/40359?error=cookies_not_supported&code=c8288630-3ed3-4376-9406-20003875ad5c"
+ },
+ {
+  "name": "Behavioral Sciences",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi"
+  ],
+  "q": "Scopus Q1",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "MDPI",
+  "date": "Rolling",
+  "timeline": "Bulanan; first decision ~27,7 hari",
+  "cost": "CHF 2.400",
+  "web": "https://www.mdpi.com/journal/behavsci?gad_source=1",
+  "submit": "https://www.mdpi.com/journal/behavsci/apc",
+  "caveat": "MDPI resmi: Scopus, SSCI WoS, PubMed, PsycInfo; JCR Q1 dan CiteScore Q1 (kategori Ecology/Evolution). APC resmi CHF 2400.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "PsycINFO",
+   "PubMed"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.mdpi.com/journal/behavsci?gad_source=1"
+ },
+ {
+  "name": "BMJ Mental Health",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi"
+  ],
+  "q": null,
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "BMJ",
+  "date": "Rolling",
+  "timeline": "Continuous online publication",
+  "cost": "GBP 3.090",
+  "web": "https://mentalhealth.bmj.com/pages/about",
+  "submit": "https://mentalhealth.bmj.com/pages/about",
+  "caveat": "BMJ resmi: WoS SCIE/ESCI, MEDLINE, Scopus; fully OA dengan APC GBP 3.090. PsycINFO tidak dinyatakan.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "PubMed",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://mentalhealth.bmj.com/pages/about"
+ },
+ {
+  "name": "Current Psychology",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi"
+  ],
+  "q": "Scopus Q1",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "Springer",
+  "date": "Rolling",
+  "timeline": "Median first decision 55 hari",
+  "cost": "Hybrid; OA pihak ketiga ~USD 3.390, rute subscription cek resmi",
+  "web": "https://link.springer.com/journal/12144?error=cookies_not_supported&code=146e7e06-b295-489b-bcba-3eea17f299d4",
+  "submit": "https://link.springer.com/journal/12144?error=cookies_not_supported&code=146e7e06-b295-489b-bcba-3eea17f299d4",
+  "caveat": "Springer resmi: PsycINFO, SCOPUS, SSCI WoS; hybrid. Q1 pihak ketiga. URL dengan parameter cookie.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "PsycINFO"
+  ],
+  "index_verified": true,
+  "index_source": "https://link.springer.com/journal/12144?error=cookies_not_supported&code=146e7e06-b295-489b-bcba-3eea17f299d4"
+ },
+ {
+  "name": "Collabra: Psychology",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi",
+   "Unverified — Hati-hati"
+  ],
+  "q": "Scopus Q1",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "University of California Press / SIPS",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "USD 1.450 (waiver/diskon tersedia)",
+  "web": "https://online.ucpress.edu/collabra/pages/About",
+  "submit": "https://online.ucpress.edu/collabra/pages/publicationfees",
+  "caveat": "UNVERIFIED: klaim Scopus Q1/WoS SSCI/PsycINFO pihak ketiga; halaman About resmi yang ditemukan tidak memuat daftar indeks. APC resmi UC Press USD 1.450.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "Meta-Psychology",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi",
+   "Unverified — Hati-hati"
+  ],
+  "q": null,
+  "free": 1,
+  "island": "Online",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Linnaeus University Press",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Rp0",
+  "web": "https://open.lnu.se/index.php/metapsychology",
+  "submit": "https://open.lnu.se/index.php/metapsychology/about",
+  "caveat": "UNVERIFIED indeks: situs resmi diamond OA tanpa processing fees, tetapi bukti Scopus/WoS/PsycINFO tidak ditemukan (pihak ketiga hanya DOAJ).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "Psychological Science",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi",
+   "Unverified — Hati-hati"
+  ],
+  "q": "Scopus Q1",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "SAGE / Association for Psychological Science",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Rute subscription pihak ketiga gratis; OA ~USD 3.900",
+  "web": "https://www.journalindexes.com/psychological-science-09567976/",
+  "submit": "https://www.journalindexes.com/psychological-science-09567976/",
+  "caveat": "UNVERIFIED: klaim Scopus Q1/WoS SSCI/PubMed/PsycINFO pihak ketiga; halaman resmi SAGE/APS belum ditemukan.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "PsyCh Journal",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi",
+   "Unverified — Hati-hati"
+  ],
+  "q": "Scopus Q3",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Wiley / Institute of Psychology, Chinese Academy of Sciences",
+  "date": "Rolling",
+  "timeline": "Median first decision 3 hari (Wiley)",
+  "cost": "USD 1.750 (Wiley 2024 flips)",
+  "web": "https://onlinelibrary.wiley.com/journal/20460260",
+  "submit": "https://onlinelibrary.wiley.com/journal/20460260",
+  "caveat": "UNVERIFIED: halaman Wiley resmi menyebut extensive indexing/CiteScore/JIF tanpa daftar indeks di snippet; klaim Scopus Q3/WoS/PsycINFO pihak ketiga.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "Europe's Journal of Psychology",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi",
+   "Unverified — Hati-hati"
+  ],
+  "q": "Scopus Q2",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "PsychOpen",
+  "date": "Rolling",
+  "timeline": "Kuartalan; peer review ~225 hari (pihak ketiga)",
+  "cost": "Rp0 menurut DOAJ/pihak ketiga",
+  "web": "https://www.journalindexes.com/europe-s-journal-of-psychology-18410413/",
+  "submit": "https://www.journalindexes.com/europe-s-journal-of-psychology-18410413/",
+  "caveat": "UNVERIFIED: klaim Scopus Q2/WoS ESCI/PubMed dan no APC pihak ketiga mengutip DOAJ/official list; situs resmi jurnal belum ditemukan di hasil pencarian.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "Asian Journal of Social Psychology",
+  "type": "Jurnal",
+  "fields": [
+   "Psikologi",
+   "Unverified — Hati-hati"
+  ],
+  "q": "Scopus Q2",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "Wiley-Blackwell",
+  "date": "Rolling",
+  "timeline": "Belum diketahui — cek situs resmi",
+  "cost": "Hybrid; OA pihak ketiga EUR 2.083",
+  "web": "https://www.journalindexes.com/asian-journal-of-social-psychology-13672223/",
+  "submit": "https://www.journalindexes.com/asian-journal-of-social-psychology-13672223/",
+  "caveat": "UNVERIFIED: klaim Scopus Q2/WoS SSCI/PsycINFO pihak ketiga; halaman resmi Wiley belum ditemukan.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "Cakrawala Pendidikan",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "Scopus Q2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Pendidikan umum",
+  "status": "Berbayar",
+  "org": "Universitas Negeri Yogyakarta",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC sekitar Rp1.000.000",
+  "web": "https://journal.uny.ac.id/cp/about/index",
+  "submit": "https://journal.uny.ac.id/cp/about/index",
+  "caveat": "Kuartil CiteScore Q2, SJR Q3; situs resmi menyatakan terindeks Scopus sejak 2018. Cek APC terbaru sebelum submit.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.uny.ac.id/cp/about/index"
+ },
+ {
+  "name": "Jurnal Pendidikan IPA Indonesia",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "Scopus Q2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Pendidikan IPA/sains",
+  "status": "Berbayar",
+  "org": "Universitas Negeri Semarang",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC dilaporkan Rp2.750.000–Rp5.000.000 (sumber berbeda)",
+  "web": "https://journal.unnes.ac.id/journals/jpii",
+  "submit": "https://journal.unnes.ac.id/journals/jpii",
+  "caveat": "Kuartil CiteScore Q2, SJR Q3. APC konflik antar sumber (DOAJ Rp5.000.000); konfirmasi di situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.unnes.ac.id/journals/jpii"
+ },
+ {
+  "name": "Journal on Mathematics Education",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "Scopus Q2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Pendidikan matematika",
+  "status": "Berbayar",
+  "org": "Universitas Sriwijaya",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC US$250–450 (sumber berbeda); waiver disebut tersedia",
+  "web": "https://jme.ejournal.unsri.ac.id",
+  "submit": "https://jme.ejournal.unsri.ac.id",
+  "caveat": "CiteScore & SJR Q2 kategori Education. APC DOAJ US$450 vs sumber lain US$250; cek situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/journal-on-mathematics-education-20878885.html"
+ },
+ {
+  "name": "Indonesian Journal of Applied Linguistics",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "Scopus Q2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Linguistik terapan / pendidikan bahasa",
+  "status": "Berbayar",
+  "org": "UPT Balai Bahasa Universitas Pendidikan Indonesia",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC US$350",
+  "web": "https://ijal.upi.edu/index.php/ijal",
+  "submit": "https://ijal.upi.edu/index.php/ijal",
+  "caveat": "Situs resmi: Scopus, SINTA 1, Google Scholar. Kuartil bervariasi per kategori (Q1/Q2).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://ijal.upi.edu/index.php/ijal/about"
+ },
+ {
+  "name": "Jurnal Pendidikan Islam",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "Scopus Q1",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Pendidikan Islam",
+  "status": "Gratis belum pasti",
+  "org": "UIN Sunan Gunung Djati Bandung",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC konflik: DOAJ US$750 vs direktori menyebut tanpa fee",
+  "web": "https://journal.uinsgd.ac.id/index.php/jpi",
+  "submit": "https://journal.uinsgd.ac.id/index.php/jpi",
+  "caveat": "SINTA 1 (profil SINTA resmi) dan Scopus menurut situs resmi. Biaya konflik; jangan anggap gratis sebelum konfirmasi editor.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.uinsgd.ac.id/index.php/jpi/abstracting/indexing"
+ },
+ {
+  "name": "International Journal of Evaluation and Research in Education (IJERE)",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "Scopus Q2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Evaluasi & riset pendidikan",
+  "status": "Berbayar",
+  "org": "Institute of Advanced Engineering and Science (IAES)",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC sekitar US$475 (laporan lain bervariasi)",
+  "web": "https://ijere.iaescore.com/index.php/IJERE/index",
+  "submit": "https://ijere.iaescore.com/index.php/IJERE/index",
+  "caveat": "CiteScore Q2, SJR Q3. APC bervariasi antar direktori; cek halaman fee publisher.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalindexes.com/international-journal-of-evaluation-and-research-in-education-22528822/"
+ },
+ {
+  "name": "Jurnal Ilmiah Peuradeun",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "SINTA 1",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Pendidikan, politik, hukum, ekonomi, sosial-budaya",
+  "status": "Gratis belum pasti",
+  "org": "SCAD Independent",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC belum ditemukan",
+  "web": "https://journal.scadindependent.org/index.php/jipeuradeun",
+  "submit": "https://journal.scadindependent.org/index.php/jipeuradeun",
+  "caveat": "Situs resmi mencantumkan SINTA 1, Scopus, WoS, Google Scholar. Biaya belum terkonfirmasi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.scadindependent.org/index.php/jipeuradeun"
+ },
+ {
+  "name": "LLT Journal: A Journal on Language and Language Teaching",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "SINTA 1",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Pengajaran bahasa",
+  "status": "Gratis belum pasti",
+  "org": "Universitas Sanata Dharma",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC belum ditemukan",
+  "web": "https://ejournal.usd.ac.id/index.php/llt",
+  "submit": "https://ejournal.usd.ac.id/index.php/llt",
+  "caveat": "Situs resmi mencantumkan WoS, Scopus, Sinta 1. Biaya belum terkonfirmasi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://ejournal.usd.ac.id/index.php/llt"
+ },
+ {
+  "name": "TERAMPIL: Jurnal Pendidikan dan Pembelajaran Dasar",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "SINTA 2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Pendidikan dasar",
+  "status": "Gratis belum pasti",
+  "org": "UIN Raden Intan Lampung",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC belum ditemukan",
+  "web": "https://ejournal.radenintan.ac.id/index.php/terampil",
+  "submit": "https://ejournal.radenintan.ac.id/index.php/terampil",
+  "caveat": "Sinta 2 menurut situs resmi & profil SINTA. Biaya belum terkonfirmasi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://sinta.kemdiktisaintek.go.id/journals/detail?id=4129"
+ },
+ {
+  "name": "J-PAI: Jurnal Pendidikan Agama Islam",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "SINTA 2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Pendidikan agama Islam",
+  "status": "Berbayar",
+  "org": "UIN Maulana Malik Ibrahim Malang",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC Rp2.500.000 atau US$150; submission/editing Rp0",
+  "web": "https://ejournal.uin-malang.ac.id/index.php/",
+  "submit": "https://ejournal.uin-malang.ac.id/index.php/",
+  "caveat": "SINTA 2. URL web adalah portal jurnal UIN Malang; halaman APC resmi ada di situs yang sama.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://sinta.kemdiktisaintek.go.id/journals/profile/4149"
+ },
+ {
+  "name": "Jurnal Pendidikan Indonesia",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "SINTA 2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Pendidikan umum",
+  "status": "Gratis belum pasti",
+  "org": "Universitas Pendidikan Ganesha",
+  "date": "4 edisi/tahun: Maret, Juni, September, Desember",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC belum ditemukan",
+  "web": "https://Ejournal.Undiksha.Ac.Id/index.php/JPI/index",
+  "submit": "https://Ejournal.Undiksha.Ac.Id/index.php/JPI/index",
+  "caveat": "Terbit 4x/tahun (Mar, Jun, Sep, Des). Sinta 2 menurut profil SINTA resmi; biaya belum terkonfirmasi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://sinta.kemdiktisaintek.go.id/journals/profile/32"
+ },
+ {
+  "name": "Indonesian Journal on Learning and Advanced Education (IJOLAE)",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "SINTA 2",
+  "free": 1,
+  "island": "Indonesia",
+  "cat": "Pembelajaran & pendidikan lanjutan",
+  "status": "Gratis terkonfirmasi",
+  "org": "Universitas Muhammadiyah Surakarta",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (DOAJ)",
+  "web": "https://journals2.ums.ac.id/ijolae/announcement",
+  "submit": "https://journals2.ums.ac.id/ijolae/announcement",
+  "caveat": "Sinta 2 s.d. 2028, belum Scopus. No APC menurut DOAJ via direktori; cek situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://publiora.id/journals/indonesian-journal-on-learning-and-advanced-education-ijolae-6734"
+ },
+ {
+  "name": "Journal of Integrated Elementary Education",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "SINTA 2",
+  "free": 1,
+  "island": "Indonesia",
+  "cat": "Pendidikan dasar / PGMI",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Walisongo Semarang",
+  "date": "2 edisi/tahun: Maret & September",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa submission/publication fee (situs resmi)",
+  "web": "https://journal.walisongo.ac.id/index.php/jieed/about",
+  "submit": "https://journal.walisongo.ac.id/index.php/jieed/about",
+  "caveat": "SINTA 2 (SK 72/E/KPT/2024), terbit Maret & September. Akreditasi tercatat s.d. 2026; cek reakreditasi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://sinta.kemdiktisaintek.go.id/journals/profile/12117"
+ },
+ {
+  "name": "Educational Technology & Society",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "Scopus Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Teknologi pendidikan",
+  "status": "Gratis terkonfirmasi",
+  "org": "International Forum of Educational Technology & Society / National Taiwan Normal University (Taiwan)",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (DOAJ/direktori)",
+  "web": "https://www.j-ets.net/author_guide",
+  "submit": "https://www.j-ets.net/author_guide",
+  "caveat": "Scopus Q1 & WoS SSCI menurut direktori berbasis daftar indeks. Cek author guidelines resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/educational-technology-and-society-11763647/"
+ },
+ {
+  "name": "International Journal of Educational Technology in Higher Education",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "Scopus Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Teknologi pendidikan tinggi",
+  "status": "Gratis terkonfirmasi",
+  "org": "SpringerOpen / Universitat Oberta de Catalunya",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC; biaya ditanggung jurnal",
+  "web": "https://link.springer.com/journal/41239",
+  "submit": "https://link.springer.com/journal/41239/submission-guidelines",
+  "caveat": "Scopus Q1, WoS SSCI. Submit via Springer.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/international-journal-of-educational-technology-in-higher-education-23659440/"
+ },
+ {
+  "name": "Research in Learning Technology",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "Scopus Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Teknologi pembelajaran",
+  "status": "Gratis terkonfirmasi",
+  "org": "Association for Learning Technology (Inggris)",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (DOAJ/direktori)",
+  "web": "https://journal.alt.ac.uk/index.php/rlt/index",
+  "submit": "https://journal.alt.ac.uk/index.php/rlt/index",
+  "caveat": "Situs resmi: Scopus, ESCI (WoS), Google Scholar. CiteScore Education Q1, SJR Q2.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.alt.ac.uk/index.php/rlt/indexing"
+ },
+ {
+  "name": "Studies in Second Language Learning and Teaching",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "Scopus Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Pembelajaran & pengajaran bahasa kedua",
+  "status": "Gratis terkonfirmasi",
+  "org": "Adam Mickiewicz University (Polandia)",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (DOAJ/direktori)",
+  "web": "https://pressto.amu.edu.pl/index.php/ssllt",
+  "submit": "https://pressto.amu.edu.pl/index.php/ssllt",
+  "caveat": "Situs resmi mencantumkan SSCI/WoS dan Scopus.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://pressto.amu.edu.pl/index.php/ssllt"
+ },
+ {
+  "name": "TESL-EJ",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "Scopus Q2",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Pengajaran bahasa Inggris (TESL/TEFL)",
+  "status": "Gratis terkonfirmasi",
+  "org": "TESL-EJ (Amerika Serikat)",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa fee publikasi (situs resmi)",
+  "web": "https://tesl-ej.org/wordpress/about/",
+  "submit": "https://tesl-ej.org/wordpress/about/",
+  "caveat": "Terindeks Scopus menurut situs resmi & Scopus. Kuartil Education CiteScore Q2 (kategori lain Q1/Q2).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scopus.com/sourceid/21100904728?origin=sourceInfo&zone=refpointrank"
+ },
+ {
+  "name": "Journal of Interactive Media in Education",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "Scopus Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Media interaktif dalam pendidikan",
+  "status": "Gratis terkonfirmasi",
+  "org": "Ubiquity Press / The Open University (Inggris)",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (DOAJ/direktori)",
+  "web": "https://jime.open.ac.uk/about",
+  "submit": "https://jime.open.ac.uk/about",
+  "caveat": "Situs resmi: Scopus & WoS ESCI. CiteScore Education Q1.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://jime.open.ac.uk/about"
+ },
+ {
+  "name": "Electronic Journal of Foreign Language Teaching (e-FLT)",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "Scopus Q3",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Pengajaran bahasa asing",
+  "status": "Gratis terkonfirmasi",
+  "org": "Centre for Language Studies, National University of Singapore",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa submission/APC/publication fee (situs resmi)",
+  "web": "https://e-flt.nus.edu.sg/about-e-flt",
+  "submit": "https://e-flt.nus.edu.sg/about-e-flt",
+  "caveat": "CiteScore Education Q3 (kategori bahasa Q2). Bukti Scopus dari direktori indeks.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalindexes.com/electronic-journal-of-foreign-language-teaching-02199874/"
+ },
+ {
+  "name": "International Journal of Instruction",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan"
+  ],
+  "q": "WoS ESCI Q2",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Instruksi, pembelajaran, kurikulum, teknologi pendidikan",
+  "status": "Gratis belum pasti",
+  "org": "Eskişehir Osmangazi University (Turki)",
+  "date": "4 edisi/tahun: Januari, April, Juli, Oktober",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "No APC menurut direktori; belum terkonfirmasi di situs resmi",
+  "web": "https://e-iji.net/ats/index.php/pub/about",
+  "submit": "https://e-iji.net/ats/index.php/pub/about",
+  "caveat": "PENTING: Scopus discontinued (coverage 2013–2023); yang aktif WoS ESCI. Jangan klaim Scopus. Terbit Jan, Apr, Jul, Okt.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "WoS",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/international-journal-of-instruction-13081470/"
+ },
+ {
+  "name": "Muallimun: Jurnal Kajian Pendidikan dan Keguruan",
+  "type": "Jurnal",
+  "fields": [
+   "Pendidikan",
+   "Unverified — Hati-hati"
+  ],
+  "q": null,
+  "free": 1,
+  "island": "Indonesia",
+  "cat": "Kajian pendidikan & keguruan",
+  "status": "Gratis terkonfirmasi",
+  "org": "IAIN Palangka Raya",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (situs resmi)",
+  "web": "https://jurnal.uin-palangkaraya.ac.id/muallimun/about",
+  "submit": "https://jurnal.uin-palangkaraya.ac.id/muallimun/about",
+  "caveat": "UNVERIFIED: level SINTA belum terverifikasi (belum terbukti SINTA 1-2). 'Scopus Citedness' di situs BUKAN bukti terindeks Scopus.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": false,
+  "index_source": "https://jurnal.uin-palangkaraya.ac.id/muallimun/about"
+ },
+ {
+  "name": "Economics and Finance in Indonesia",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "SINTA 2",
+  "free": 1,
+  "island": "Indonesia",
+  "cat": "Ekonomi & keuangan Indonesia",
+  "status": "Gratis terkonfirmasi",
+  "org": "LPEM FEB Universitas Indonesia",
+  "date": "2 edisi/tahun: Juni & Desember",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa fee publikasi (situs resmi)",
+  "web": "http://efi.ui.ac.id/index.php/efi",
+  "submit": "http://efi.ui.ac.id/index.php/efi",
+  "caveat": "SINTA-2 menurut situs resmi UI; terbit Juni & Desember. Google Scholar tidak diklaim (belum eksplisit di sumber resmi yang ditemukan).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://scholarhub.ui.ac.id/efi/?fbclid=IwAR3LTnp0ZdYwdPOCpEYSZSd3_sNgnsJJTCZUlMOtID75WDqEP2ynPdU1Z3I"
+ },
+ {
+  "name": "al-Uqud: Journal of Islamic Economics",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "SINTA 2",
+  "free": 1,
+  "island": "Indonesia",
+  "cat": "Ekonomi Islam",
+  "status": "Gratis terkonfirmasi",
+  "org": "Universitas Negeri Surabaya",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (direktori)",
+  "web": "https://journal.unesa.ac.id/index.php/jie",
+  "submit": "https://journal.unesa.ac.id/index.php/jie",
+  "caveat": "Sinta 2 & Google Scholar menurut situs resmi. Klaim Scopus dari direktori tidak dipakai (tidak terbukti).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.unesa.ac.id/index.php/jie"
+ },
+ {
+  "name": "Journal of Indonesian Economy and Business",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "Scopus Q2",
+  "free": 1,
+  "island": "Indonesia",
+  "cat": "Ekonomi & bisnis Indonesia",
+  "status": "Gratis terkonfirmasi",
+  "org": "Universitas Gadjah Mada",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (DOAJ/direktori)",
+  "web": "https://journal.ugm.ac.id/jieb",
+  "submit": "https://journal.ugm.ac.id/jieb",
+  "caveat": "Situs resmi: Scopus, Google Scholar, SINTA 1. CiteScore Q2, SJR Q3. URL baru disebut journal.ugm.ac.id/v3/jieb.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.ugm.ac.id/jieb"
+ },
+ {
+  "name": "Gadjah Mada International Journal of Business",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "Scopus Q2",
+  "free": 1,
+  "island": "Indonesia",
+  "cat": "Bisnis & manajemen internasional",
+  "status": "Gratis terkonfirmasi",
+  "org": "MBA FEB Universitas Gadjah Mada",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa submission/publication fee (situs resmi)",
+  "web": "https://journal.ugm.ac.id/v3/gamaijb",
+  "submit": "https://journal.ugm.ac.id/v3/gamaijb/about/submissions",
+  "caveat": "Terindeks Scopus sejak 2010 menurut riwayat resmi; WoS ESCI menurut direktori.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.ugm.ac.id/v3/gamaijb/history"
+ },
+ {
+  "name": "Jurnal Economia",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "SINTA 2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Ekonomi, bisnis, akuntansi, manajemen, kewirausahaan, keuangan",
+  "status": "Gratis belum pasti",
+  "org": "FEB Universitas Negeri Yogyakarta",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC belum ditemukan",
+  "web": "https://jurnal.uny.ac.id/index.php/economia",
+  "submit": "https://jurnal.uny.ac.id/index.php/economia",
+  "caveat": "Sinta 2 menurut situs resmi. Google Scholar & APC belum eksplisit di sumber yang ditemukan.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://jurnal.uny.ac.id/index.php/economia"
+ },
+ {
+  "name": "Jurnal Ekonomi Bisnis dan Kewirausahaan (JEBIK)",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "SINTA 2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Ekonomi bisnis & kewirausahaan",
+  "status": "Gratis belum pasti",
+  "org": "Universitas Tanjungpura",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC belum ditemukan",
+  "web": "https://jurnal.untan.ac.id/index.php/JJ",
+  "submit": "https://jurnal.untan.ac.id/index.php/JJ",
+  "caveat": "Situs resmi: SINTA 2, Google Scholar, DOAJ, Garuda. Biaya belum terkonfirmasi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://jurnal.untan.ac.id/index.php/JJ"
+ },
+ {
+  "name": "Jurnal Sinar Manajemen",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "SINTA 2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Manajemen",
+  "status": "Berbayar",
+  "org": "FEB Universitas Muhammadiyah Palu",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC Rp3.000.000 untuk naskah diterima; tanpa submission/peer-review fee",
+  "web": "https://jurnal.unismuhpalu.ac.id/index.php/JSM/about",
+  "submit": "https://jurnal.unismuhpalu.ac.id/index.php/JSM/about",
+  "caveat": "SINTA 2 & Google Scholar menurut situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://jurnal.unismuhpalu.ac.id/index.php/JSM/about"
+ },
+ {
+  "name": "Jurnal Pendidikan Ekonomi & Bisnis (JPEB)",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "SINTA 2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Ekonomi, akuntansi, manajemen, pendidikan ekonomi",
+  "status": "Gratis belum pasti",
+  "org": "Fakultas Ekonomi Universitas Negeri Jakarta",
+  "date": "2 edisi/tahun: Maret & Oktober",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "No APC (DOAJ) vs daftar 2023 Rp1.500.000 — konflik",
+  "web": "https://journal.unj.ac.id/unj/index.php/jpeb/home_1",
+  "submit": "https://journal.unj.ac.id/unj/index.php/jpeb/home_1",
+  "caveat": "Sinta 2 s.d. Vol.15 No.2 (2027), terbit Maret & Oktober. Biaya konflik antar sumber; konfirmasi editor.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://sinta.kemdiktisaintek.go.id/journals/profile/1810"
+ },
+ {
+  "name": "Journal of Economics, Business, & Accountancy Ventura (JEBAV)",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "SINTA 2",
+  "free": 1,
+  "island": "Indonesia",
+  "cat": "Ekonomi, bisnis, perbankan, akuntansi",
+  "status": "Gratis terkonfirmasi",
+  "org": "Universitas Hayam Wuruk Perbanas",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (DOAJ via direktori)",
+  "web": "https://journal.perbanas.ac.id/index.php/jebav/fc",
+  "submit": "https://journal.perbanas.ac.id/index.php/jebav/fc",
+  "caveat": "Situs resmi: terindeks SINTA, DOAJ, Google Scholar. Sinta 2 menurut data SINTA via direktori.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://publiora.id/journals/journal-of-economics-business-accountancy-ventura-717"
+ },
+ {
+  "name": "Journal of Developing Economies",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "SINTA 2",
+  "free": 1,
+  "island": "Indonesia",
+  "cat": "Ekonomi pembangunan",
+  "status": "Gratis terkonfirmasi",
+  "org": "FEB Universitas Airlangga",
+  "date": "2 edisi/tahun: Juni & Desember",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (DOAJ via direktori)",
+  "web": "https://e-journal.unair.ac.id/JDE",
+  "submit": "https://e-journal.unair.ac.id/JDE",
+  "caveat": "Situs resmi: Sinta 2 s.d. Vol.12 No.2 (2027), Google Scholar, DOAJ. Terbit Juni & Desember, full English.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://e-journal.unair.ac.id/JDE"
+ },
+ {
+  "name": "BISMA (Bisnis dan Manajemen)",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "SINTA 1",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Bisnis, manajemen, akuntansi",
+  "status": "Gratis belum pasti",
+  "org": "FEB Universitas Negeri Surabaya",
+  "date": "2 edisi/tahun: April & Oktober",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC belum ditemukan",
+  "web": "https://journal.unesa.ac.id/index.php/bisma/",
+  "submit": "https://journal.unesa.ac.id/index.php/bisma/",
+  "caveat": "Sinta 1 & Google Scholar menurut profil SINTA resmi; terbit April & Oktober. Citation analysis situs menyebut Scopus, tidak diklaim sebagai indeks.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://sinta.kemdiktisaintek.go.id/journals/detail/?id=3610"
+ },
+ {
+  "name": "Jurnal Akuntansi dan Keuangan Indonesia (JAKI)",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "SINTA 2",
+  "free": 0,
+  "island": "Indonesia",
+  "cat": "Akuntansi & keuangan",
+  "status": "Gratis belum pasti",
+  "org": "Departemen Akuntansi FEB Universitas Indonesia",
+  "date": "2 edisi/tahun: Juni & Desember",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "APC belum ditemukan",
+  "web": "https://sinta.kemdiktisaintek.go.id/journals/profile/714",
+  "submit": "https://sinta.kemdiktisaintek.go.id/journals/profile/714",
+  "caveat": "Sinta 2 & Google Scholar menurut profil SINTA resmi; terbit Juni & Desember. Homepage resmi jurnal & APC belum ditemukan di pencarian — web mengarah ke profil SINTA.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://sinta.kemdiktisaintek.go.id/journals/profile/714"
+ },
+ {
+  "name": "Journal of Economic Education and Entrepreneurship Studies (JE3S)",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "SINTA 2",
+  "free": 1,
+  "island": "Indonesia",
+  "cat": "Pendidikan ekonomi, kewirausahaan, literasi keuangan",
+  "status": "Gratis terkonfirmasi",
+  "org": "FEB Universitas Negeri Makassar",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (DOAJ via direktori)",
+  "web": "https://journal.feb-unm.com/index.php/JE3S",
+  "submit": "https://journal.feb-unm.com/index.php/JE3S",
+  "caveat": "Sinta 2 menurut profil SINTA & pengumuman prodi; belum Scopus.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://sinta.kemdiktisaintek.go.id/journals/profile/11683"
+ },
+ {
+  "name": "Indonesian Capital Market Review",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "WoS ESCI Q4",
+  "free": 1,
+  "island": "Indonesia",
+  "cat": "Pasar modal & keuangan empiris",
+  "status": "Gratis terkonfirmasi",
+  "org": "FEB Universitas Indonesia",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (direktori, diamond OA)",
+  "web": "http://journal.ui.ac.id/icmr",
+  "submit": "http://journal.ui.ac.id/index.php/icmr/about/submissions#authorGuidelines",
+  "caveat": "WoS ESCI menurut Scholar Hub UI & direktori indeks. BUKAN Scopus (tidak ada di daftar Scopus).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://scholarhub.ui.ac.id/peer_review_list.html"
+ },
+ {
+  "name": "Journal of Economics and Management",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "Scopus Q2",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Ekonomi & manajemen",
+  "status": "Gratis terkonfirmasi",
+  "org": "University of Economics in Katowice (Polandia)",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC wajib (situs resmi universitas)",
+  "web": "https://www.ue.katowice.pl/en/university/journals/journal-of-economics-and-management/about-jem.html",
+  "submit": "https://www.ue.katowice.pl/en/university/journals/journal-of-economics-and-management/about-jem.html",
+  "caveat": "Situs resmi universitas: terindeks Scopus & Google Scholar, open access.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.ue.katowice.pl/en/university/journals/journal-of-economics-and-management/aims-scope.html"
+ },
+ {
+  "name": "Studia Universitatis Vasile Goldis Arad, Economics Series",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "Scopus Q3",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Ekonomi",
+  "status": "Gratis terkonfirmasi",
+  "org": "Vasile Goldis Western University of Arad (Romania)",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (direktori)",
+  "web": "https://publicatii.uvvg.ro/index.php/studiaeconomia",
+  "submit": "https://publicatii.uvvg.ro/index.php/studiaeconomia",
+  "caveat": "Situs universitas: Scopus sejak 2019, WoS ESCI sejak 2018. CiteScore Q3, SJR Q4. Cek fee resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://publicatii.uvvg.ro/index.php/studiaeconomia"
+ },
+ {
+  "name": "European Journal of Management and Business Economics",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "Scopus Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Manajemen & ekonomi bisnis",
+  "status": "Gratis terkonfirmasi",
+  "org": "Emerald Publishing",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Diamond OA, tanpa APC (situs Emerald)",
+  "web": "https://www.emerald.com/ejmbe",
+  "submit": "https://www.emerald.com/ejmbe",
+  "caveat": "Scopus Q1 & WoS ESCI menurut direktori berbasis daftar indeks.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/european-journal-of-management-and-business-economics-24448451/"
+ },
+ {
+  "name": "Economic Alternatives",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "Scopus Q3",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Ekonomi",
+  "status": "Gratis terkonfirmasi",
+  "org": "University of National and World Economy (Bulgaria)",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa publication fee/APC (pengumuman resmi UNWE)",
+  "web": "https://www.unwe.bg/eajournal/en",
+  "submit": "https://www.unwe.bg/eajournal/en",
+  "caveat": "Pengumuman resmi UNWE: Scopus sejak 2019, CiteScore Q3, tanpa fee.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.unwe.bg/en/news/78799/from-rss.html"
+ },
+ {
+  "name": "Economic Research-Ekonomska Istraživanja",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "Scopus Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Riset ekonomi",
+  "status": "Gratis terkonfirmasi",
+  "org": "Juraj Dobrila University of Pula (Kroasia)",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Gratis menurut situs resmi; direktori lain menyebut APC opsional",
+  "web": "https://ojs.srce.hr/er",
+  "submit": "https://hrcak.srce.hr/ojs/index.php/er/index",
+  "caveat": "CiteScore Q1, SJR Q2. Model biaya konflik antar sumber; situs resmi menyatakan submit & publish gratis.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://ojs.srce.hr/er"
+ },
+ {
+  "name": "Borsa Istanbul Review",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "Scopus Q1",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Keuangan & pasar modal",
+  "status": "Gratis belum pasti",
+  "org": "Borsa Istanbul / Elsevier (Turki)",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Konflik: tanpa fee (snippet lama) vs APC US$1.500 (direktori terbaru)",
+  "web": "https://www.sciencedirect.com/journal/borsa-istanbul-review",
+  "submit": "https://www.sciencedirect.com/journal/borsa-istanbul-review",
+  "caveat": "Scopus Q1 & WoS SSCI. Biaya konflik; cek halaman fee ScienceDirect terbaru sebelum submit.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.sciencedirect.com/journal/borsa-istanbul-review/about/news/borsa-istanbul-review-is-now-included-in-scopus"
+ },
+ {
+  "name": "Journal of Economics and Development",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan"
+  ],
+  "q": "Scopus Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Ekonomi & pembangunan",
+  "status": "Gratis terkonfirmasi",
+  "org": "National Economics University (Vietnam) / Emerald Publishing",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Diamond OA, tanpa APC (situs Emerald)",
+  "web": "https://www.emerald.com/jed",
+  "submit": "https://www.emerald.com/jed",
+  "caveat": "Pengumuman resmi NEU: WoS ESCI sejak 27 Agu 2024, Scopus sejak Des 2023.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://neu.edu.vn/en/national-economics-universitys-journal-of-economics-and-development-joins-web-of-science/"
+ },
+ {
+  "name": "Studies in Business and Economics",
+  "type": "Jurnal",
+  "fields": [
+   "Ekonomi, Bisnis & Keuangan",
+   "Unverified — Hati-hati"
+  ],
+  "q": "Scopus Q2",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Ekonomi & bisnis",
+  "status": "Gratis terkonfirmasi",
+  "org": "Sciendo / De Gruyter (Romania)",
+  "date": "Terbit berkala; rolling submission",
+  "timeline": "Submit online sepanjang tahun; cek edisi berjalan di situs resmi",
+  "cost": "Tanpa APC (direktori/DOAJ)",
+  "web": "https://journalsfinder.com/journal/studies-in-business-and-economics",
+  "submit": "https://journalsfinder.com/journal/studies-in-business-and-economics",
+  "caveat": "UNVERIFIED dari sumber resmi: bukti Scopus Q2 (CiteScore)/Q3 (SJR) & WoS ESCI hanya dari direktori; homepage resmi publisher belum ditemukan, web mengarah ke direktori.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": false,
+  "index_source": "https://journalindexes.com/studies-in-business-and-economics-18424120/"
+ },
+ {
+  "name": "Ahkam: Jurnal Ilmu Syariah",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Syariah dan Hukum UIN Syarif Hidayatullah Jakarta",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Submit→terbit ±4 minggu (DOAJ)",
+  "cost": "Rp0 (diamond OA, DOAJ)",
+  "web": "http://journal.uinjkt.ac.id/index.php/ahkam/index",
+  "submit": "http://journal.uinjkt.ac.id/index.php/ahkam/index",
+  "caveat": "Q1 Religious Studies & Law; no APC menurut DOAJ. Cek ulang fee di OJS.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/ahkam-jurnal-ilmu-syariah-14124734.html"
+ },
+ {
+  "name": "Syariah: Jurnal Hukum dan Pemikiran",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Kalimantan",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Syariah UIN Antasari Banjarmasin",
+  "date": "2×/tahun (Jul & Des)",
+  "timeline": "Submit→terbit ±8 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://jurnal.uin-antasari.ac.id/index.php/syariah/",
+  "submit": "https://jurnal.uin-antasari.ac.id/index.php/syariah/",
+  "caveat": "Situs resmi mencantumkan Sinta 1, Scopus, Google Scholar, DOAJ.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://jurnal.uin-antasari.ac.id/index.php/syariah/"
+ },
+ {
+  "name": "Al-Istinbath: Jurnal Hukum Islam",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "IAIN Curup",
+  "date": "2×/tahun (Mei & Nov)",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://journal.iaincurup.ac.id/index.php/alistinbath",
+  "submit": "http://journal.iaincurup.ac.id/index.php/alistinbath",
+  "caveat": "Scopus Q1 menurut daftar diamond OA berbasis DOAJ/SCImago; situs resmi mencantumkan SINTA & Google Scholar.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "Al-Jami'ah: Journal of Islamic Studies",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Sunan Kalijaga Yogyakarta",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±6 minggu (DOAJ)",
+  "cost": "Rp0",
+  "web": "https://aljamiah.or.id/ajis/about",
+  "submit": "https://aljamiah.or.id/ajis/about",
+  "caveat": "Situs resmi: tidak memungut APC/submission fee. ESCI Q3, Scopus Q1.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/al-jamiah-journal-of-islamic-studies-0126012x.html"
+ },
+ {
+  "name": "Jurnal Studi Ilmu-ilmu Al-Qur'an dan Hadis",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Ushuluddin UIN Sunan Kalijaga",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±11 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://ejournal.uin-suka.ac.id/ushuluddin/alquran",
+  "submit": "http://ejournal.uin-suka.ac.id/ushuluddin/alquran",
+  "caveat": "Situs resmi: Citation Analysis Scopus | DOAJ | Sinta | Google Scholar.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "http://ejournal.uin-suka.ac.id/ushuluddin/alquran"
+ },
+ {
+  "name": "Al-Ahwal: Jurnal Hukum Keluarga Islam",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Sunan Kalijaga Yogyakarta",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Submit→terbit ±16 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://ejournal.uin-suka.ac.id/syariah/Ahwal",
+  "submit": "http://ejournal.uin-suka.ac.id/syariah/Ahwal",
+  "caveat": "Situs resmi: Sinta 1 sejak 2023, terindeks Scopus.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "http://ejournal.uin-suka.ac.id/syariah/Ahwal"
+ },
+ {
+  "name": "Mazahib: Jurnal Pemikiran Hukum Islam",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Kalimantan",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Syariah UIN Sultan Aji Muhammad Idris Samarinda",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±4 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://journal.uinsi.ac.id/index.php/mazahib/index",
+  "submit": "https://journal.uinsi.ac.id/index.php/mazahib/index",
+  "caveat": "Scopus Q1 & no APC menurut daftar diamond OA (DOAJ/SCImago).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "Nurani: Jurnal Kajian Syari'ah dan Masyarakat",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Syariah dan Hukum UIN Raden Fatah Palembang",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±4 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://jurnal.radenfatah.ac.id/index.php/Nurani",
+  "submit": "http://jurnal.radenfatah.ac.id/index.php/Nurani",
+  "caveat": "Situs resmi mencantumkan Scopus, Google Scholar, Sinta.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "http://jurnal.radenfatah.ac.id/index.php/Nurani"
+ },
+ {
+  "name": "Al-Ahkam: Jurnal Ilmu Syari'ah dan Hukum",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Syariah UIN Raden Mas Said Surakarta",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Submit→terbit ±20 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://ejournal.uinsaid.ac.id/index.php/al-ahkam/index",
+  "submit": "https://ejournal.uinsaid.ac.id/index.php/al-ahkam/index",
+  "caveat": "Scopus Q1 Religious Studies (Q3 Law) & no APC menurut DOAJ/SCImago; situs resmi mencantumkan Google Scholar.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "Jurnal Pendidikan Agama Islam",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Departemen Pendidikan Agama Islam UIN Sunan Kalijaga",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://ejournal.uin-suka.ac.id/tarbiyah/index.php/jpai",
+  "submit": "http://ejournal.uin-suka.ac.id/tarbiyah/index.php/jpai",
+  "caveat": "Scopus Q1 Religious Studies, no APC (DOAJ).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/jurnal-pendidikan-agama-islam-18295746.html"
+ },
+ {
+  "name": "Studia Islamika: Indonesian Journal for Islamic Studies",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora",
+   "Unverified — Hati-hati"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "PPIM UIN Syarif Hidayatullah Jakarta",
+  "date": "3×/tahun",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0",
+  "web": "http://journal.uinjkt.ac.id/index.php/studia-islamika",
+  "submit": "http://journal.uinjkt.ac.id/index.php/studia-islamika",
+  "caveat": "Scopus sejak 2015 menurut situs/jurnal; klaim WoS-ESCI & SINTA 1 dari promosi/agregator, belum terverifikasi sumber resmi — hati-hati.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "Qudus International Journal of Islamic Studies (QIJIS)",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Sunan Kudus (STAIN Kudus)",
+  "date": "Rolling",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0",
+  "web": "https://journal.iainkudus.ac.id/index.php/QIJIS/index",
+  "submit": "https://journal.iainkudus.ac.id/index.php/QIJIS/index",
+  "caveat": "Scopus Q1, no APC menurut publisher website via JournalCompass.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/qudus-international-journal-of-islamic-studies-23551895.html"
+ },
+ {
+  "name": "Journal of Indonesian Islam (JIIS)",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Pascasarjana UIN Sunan Ampel Surabaya",
+  "date": "Rolling",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp7.500.000/artikel",
+  "web": "https://jiis.uinsa.ac.id/index.php/JIIs/about/editorialPolicies",
+  "submit": "https://jiis.uinsa.ac.id/index.php/JIIs/about/editorialPolicies",
+  "caveat": "APC resmi di situs jurnal Rp7,5 jt setelah diterima; sebagian agregator lama menyebut gratis — pakai situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/journal-of-indonesian-islam-19786301.html"
+ },
+ {
+  "name": "Ulumuna: Journal of Islamic Studies",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Bali/Nusa Tenggara",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "UIN Mataram",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±22 minggu",
+  "cost": "Rp3.500.000/artikel",
+  "web": "https://ulumuna.or.id/index.php/ujis/about",
+  "submit": "https://ulumuna.or.id/index.php/ujis/about/submissions",
+  "caveat": "APC Rp3,5 jt sejak Vol.30 No.1 2026 menurut halaman submissions resmi; fast-track Rp1 jt opsional.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/ulumuna-14113457.html"
+ },
+ {
+  "name": "ADDIN: Media Dialektika Ilmu Islam",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora",
+   "Unverified — Hati-hati"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "IAIN/UIN Sunan Kudus",
+  "date": "2×/tahun",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0",
+  "web": "https://journal.uinsuku.ac.id/index.php/Addin",
+  "submit": "https://journal.uinsuku.ac.id/index.php/Addin",
+  "caveat": "SINTA 1 & gratis terkonfirmasi situs resmi; klaim Scopus Q1 dari flyer promosi, belum ada bukti Scopus resmi — hati-hati.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": false,
+  "index_source": ""
+ },
+ {
+  "name": "Jurisdictie: Jurnal Hukum dan Syariah",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora",
+   "Unverified — Hati-hati"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Maulana Malik Ibrahim Malang",
+  "date": "Rolling",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0 (menurut agregator)",
+  "web": "https://ejournal.uin-malang.ac.id/index.php/jurisdictie/article/download/4107/5565",
+  "submit": "https://ejournal.uin-malang.ac.id/index.php/jurisdictie/article/download/4107/5565",
+  "caveat": "Scopus Q1/SINTA & no APC hanya dari agregator Publiora; verifikasi di OJS/SINTA sebelum submit — hati-hati.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": false,
+  "index_source": "https://publiora.id/journals/jurisdictie-jurnal-hukum-dan-syariah-245"
+ },
+ {
+  "name": "Jurnal Ilmiah Islam Futura",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Ar-Raniry Banda Aceh",
+  "date": "Rolling",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0",
+  "web": "https://jurnal.ar-raniry.ac.id/islamfutura",
+  "submit": "https://jurnal.ar-raniry.ac.id/islamfutura",
+  "caveat": "Scopus resmi (coverage 2019–2026), SINTA 1 2023–2027 menurut situs jurnal; no APC menurut homepage.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scopus.com/sourceid/21101107566?origin=sourceInfo&zone=refpointrank"
+ },
+ {
+  "name": "International Journal of Islamic Thought",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universiti Kebangsaan Malaysia",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "USD 200",
+  "web": "http://www.ukm.my/ijit",
+  "submit": "http://www.ukm.my/ijit",
+  "caveat": "Scopus Q1 Arts & Humanities (Q2 Social Sciences), WoS-ESCI; processing fee USD200.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/international-journal-of-islamic-thought-22321314/"
+ },
+ {
+  "name": "Journal of Islamic Studies",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Oxford University Press / Oxford Centre for Islamic Studies",
+  "date": "Rolling",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0 jalur subscription (OA opsional ±USD4.026)",
+  "web": "https://academic.oup.com/jis",
+  "submit": "https://academic.oup.com/jis/pages/General_Instructions",
+  "caveat": "Scopus Q1, WoS-AHCI. Gratis via jalur standar; OA berbayar mahal.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/journal-of-islamic-studies-09552340/"
+ },
+ {
+  "name": "Wacana: Journal of the Humanities of Indonesia",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Ilmu Pengetahuan Budaya Universitas Indonesia",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±21 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://scholarhub.ui.ac.id/wacana/",
+  "submit": "https://scholarhub.ui.ac.id/wacana/",
+  "caveat": "Situs resmi: Sinta 1 dan Scopus Q2.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://scholarhub.ui.ac.id/wacana/"
+ },
+ {
+  "name": "De Jure: Jurnal Hukum dan Syar'iah",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Fakultas Syariah UIN Maulana Malik Ibrahim Malang",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp5.500.000/artikel",
+  "web": "https://ejournal.uin-malang.ac.id/index.php/syariah/pages/view/apc",
+  "submit": "https://ejournal.uin-malang.ac.id/index.php/syariah/pages/view/apc",
+  "caveat": "Scopus resmi Q1, SINTA 1; APC Rp5,5 jt sejak Vol.17 No.2 2025.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scopus.com/sourceid/21101198446?origin=sourceInfo&zone=refpointrank"
+ },
+ {
+  "name": "Al-Ihkam: Jurnal Hukum dan Pranata Sosial",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Fakultas Syariah UIN Madura",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp7.500.000/artikel",
+  "web": "https://ejournal.uinmadura.ac.id/index.php/alihkam/article_processing_charges",
+  "submit": "https://ejournal.uinmadura.ac.id/index.php/alihkam/article_processing_charges",
+  "caveat": "Scopus Q1 & SINTA 1 menurut agregator berbasis SINTA/DOAJ; APC resmi Rp7,5 jt di situs jurnal.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://publiora.id/journals/al-ihkam-jurnal-hukum-dan-pranata-sosial-1614"
+ },
+ {
+  "name": "International Journal of Islamic Khazanah",
+  "type": "Jurnal",
+  "fields": [
+   "Islam & Humaniora"
+  ],
+  "q": "Q4",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UIN Sunan Gunung Djati Bandung",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±10 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://journal.uinsgd.ac.id/index.php/ijik/announcement/view/121",
+  "submit": "https://journal.uinsgd.ac.id/index.php/ijik/announcement/view/121",
+  "caveat": "Diterima Scopus Nov 2025 menurut pengumuman resmi jurnal; Q4 SCImago, no APC (DOAJ).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "Jurnal Konstitusi",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Mahkamah Konstitusi RI",
+  "date": "4×/tahun",
+  "timeline": "Submit→terbit ±11 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://jurnalkonstitusi.mkri.id/index.php/jk/index",
+  "submit": "https://jurnalkonstitusi.mkri.id/index.php/jk/index",
+  "caveat": "Situs resmi: SINTA 1 (2024–2027), terindeks Scopus; acceptance rate ±3%.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://jurnalkonstitusi.mkri.id/index.php/jk/index"
+ },
+ {
+  "name": "Hasanuddin Law Review",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Sulawesi",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Universitas Hasanuddin",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://pasca.unhas.ac.id/ojs/index.php/halrev",
+  "submit": "http://pasca.unhas.ac.id/ojs/index.php/halrev",
+  "caveat": "Scopus Q1 Law, no APC (DOAJ). Sedang migrasi ke Digital Commons Elsevier — cek platform submit terbaru.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/hasanuddin-law-review-24429880.html"
+ },
+ {
+  "name": "Brawijaya Law Journal",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Brawijaya",
+  "date": "2×/tahun (Apr & Okt)",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://lawjournal.ub.ac.id/index.php/law",
+  "submit": "http://lawjournal.ub.ac.id/index.php/law",
+  "caveat": "Situs resmi: terindeks SCOPUS, DOAJ, Google Scholar, SINTA.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "http://lawjournal.ub.ac.id/index.php/law"
+ },
+ {
+  "name": "Sriwijaya Law Review",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Sriwijaya",
+  "date": "2×/tahun (Jan & Jul)",
+  "timeline": "Submit→terbit ±8 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "http://journal.fh.unsri.ac.id/index.php/sriwijayalawreview/index",
+  "submit": "http://journal.fh.unsri.ac.id/index.php/sriwijayalawreview/index",
+  "caveat": "Situs resmi: Indexed by SCOPUS | DOAJ | Sinta | Google Scholar.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "http://journal.fh.unsri.ac.id/index.php/sriwijayalawreview/index"
+ },
+ {
+  "name": "Yuridika",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Universitas Airlangga",
+  "date": "3×/tahun",
+  "timeline": "Submit→terbit ±4 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://e-journal.unair.ac.id/YDK",
+  "submit": "https://e-journal.unair.ac.id/YDK",
+  "caveat": "Situs resmi: SINTA 1, diterima Scopus 3 Mar 2023.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://e-journal.unair.ac.id/YDK"
+ },
+ {
+  "name": "Mimbar Hukum",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Gadjah Mada",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Submit→terbit ±4 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://jurnal.ugm.ac.id/v3/MH",
+  "submit": "https://jurnal.ugm.ac.id/v3/MH",
+  "caveat": "Scopus Q2 & no APC menurut daftar diamond OA (DOAJ/SCImago).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "The Indonesian Journal of Socio-Legal Studies",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Indonesia",
+  "date": "2×/tahun (Mar & Sep)",
+  "timeline": "Submit→terbit ±8 minggu",
+  "cost": "Rp0",
+  "web": "https://scholarhub.ui.ac.id/ijsls/",
+  "submit": "https://scholarhub.ui.ac.id/ijsls/",
+  "caveat": "Situs resmi: APC Free, Scopus Q2.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://scholarhub.ui.ac.id/ijsls/"
+ },
+ {
+  "name": "Indonesian Journal of International Law",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q3",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Indonesia",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±20 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://scholarhub.ui.ac.id/ijil/",
+  "submit": "https://scholarhub.ui.ac.id/ijil/",
+  "caveat": "Situs resmi: sejak 2022 terindeks Scopus dan SINTA 1.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://scholarhub.ui.ac.id/ijil/"
+ },
+ {
+  "name": "Human Rights in the Global South",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q3",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Serikat Pengajar HAM Indonesia (SEPAHAM)",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://journal.sepaham.or.id/index.php/HRGS/index",
+  "submit": "https://journal.sepaham.or.id/index.php/HRGS/index",
+  "caveat": "Scopus Q3 & no APC menurut daftar diamond OA (DOAJ/SCImago).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "Administrative and Environmental Law Review",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q3",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Lampung",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±24 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://jurnal.fh.unila.ac.id/index.php/aelr",
+  "submit": "https://jurnal.fh.unila.ac.id/index.php/aelr",
+  "caveat": "Situs resmi menampilkan logo Scopus/DOAJ/SINTA/Google Scholar.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://jurnal.fh.unila.ac.id/index.php/aelr"
+ },
+ {
+  "name": "Lampung Journal of International Law",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q4",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Lampung",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±24 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://jurnal.fh.unila.ac.id/index.php/lajil",
+  "submit": "https://jurnal.fh.unila.ac.id/index.php/lajil",
+  "caveat": "Scopus Q4 & no APC menurut daftar diamond OA (DOAJ/SCImago).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://openaccessfinder.de/countries/indonesia/"
+ },
+ {
+  "name": "Indonesia Private Law Review",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q4",
+  "free": 1,
+  "island": "Sumatera",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Fakultas Hukum Universitas Lampung",
+  "date": "2×/tahun",
+  "timeline": "Submit→terbit ±24 minggu",
+  "cost": "Rp0 (diamond OA)",
+  "web": "https://jurnal.fh.unila.ac.id/index.php/iplr",
+  "submit": "https://jurnal.fh.unila.ac.id/index.php/iplr",
+  "caveat": "Situs resmi menampilkan logo Scopus/Google Scholar/DOAJ/SINTA.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://jurnal.fh.unila.ac.id/index.php/iplr"
+ },
+ {
+  "name": "Legality: Jurnal Ilmiah Hukum",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "Fakultas Hukum Universitas Muhammadiyah Malang",
+  "date": "2×/tahun (Mar & Sep)",
+  "timeline": "Rolling submission; cek OJS resmi",
+  "cost": "Rp0 menurut agregator; cek OJS",
+  "web": "https://ejournal.umm.ac.id/index.php/legality",
+  "submit": "https://ejournal.umm.ac.id/index.php/legality",
+  "caveat": "Situs resmi: Scopus, Google Scholar, SINTA 1. APC tidak tercantum di hasil pencarian; acceptance rate ±2%.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://ejournal.umm.ac.id/index.php/legality"
+ },
+ {
+  "name": "AJIL Unbound",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Cambridge University Press / ASIL",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±8 minggu",
+  "cost": "Rp0",
+  "web": "https://www.cambridge.org/core/journals/american-journal-of-international-law/information/ajil-unbound-open-access-information",
+  "submit": "https://www.cambridge.org/core/journals/american-journal-of-international-law/information/ajil-unbound-open-access-information",
+  "caveat": "Scopus Q1, WoS-ESCI; APC tidak pernah dibebankan (Cambridge). Hanya proposal simposium, bukan artikel individual unsolicited.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/ajil-unbound-23987723/"
+ },
+ {
+  "name": "International Journal for Crime, Justice and Social Democracy",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Queensland University of Technology, Australia",
+  "date": "Rolling",
+  "timeline": "Peer review ±6–8 minggu",
+  "cost": "Rp0",
+  "web": "https://www.crimejusticejournal.com/about",
+  "submit": "https://www.crimejusticejournal.com/about/submissions",
+  "caveat": "Scopus Q1 Law, WoS-ESCI; situs resmi: no APCs.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/international-journal-for-crime-justice-and-social-democracy-22027998/"
+ },
+ {
+  "name": "Journal of Law and Political Economy",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "UC Berkeley School of Law / eScholarship",
+  "date": "Rolling",
+  "timeline": "Submit→terbit ±52 minggu",
+  "cost": "Rp0",
+  "web": "https://escholarship.org/uc/lawandpoliticaleconomy",
+  "submit": "https://escholarship.org/uc/lawandpoliticaleconomy",
+  "caveat": "Scopus Q1 Law, no APC menurut DOAJ via VU guide; single-submission policy.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalpublishingguide.vu.nl/WebQuery/vubrowser/91776"
+ },
+ {
+  "name": "Volksgeist: Jurnal Ilmu Hukum dan Konstitusi",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Fakultas Syariah UIN Saifuddin Zuhri Purwokerto",
+  "date": "2×/tahun (Jun & Des)",
+  "timeline": "Submit→terbit ±4 minggu",
+  "cost": "Rp650.000/artikel",
+  "web": "https://ejournal.uinsaizu.ac.id/index.php/volksgeist",
+  "submit": "https://ejournal.uinsaizu.ac.id/index.php/volksgeist",
+  "caveat": "Scopus resmi Q1, SINTA 1 menurut situs jurnal; APC Rp650 rb (DOAJ) — murah.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scopus.com/sourceid/21101176851?origin=sourceInfo&zone=refpointrank"
+ },
+ {
+  "name": "Lex Scientia Law Review",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Fakultas Hukum Universitas Negeri Semarang",
+  "date": "2×/tahun (Mei & Nov)",
+  "timeline": "Submit→terbit ±24 minggu",
+  "cost": "Rp5.000.000/artikel",
+  "web": "https://journal.unnes.ac.id/journals/lslr",
+  "submit": "https://journal.unnes.ac.id/journals/lslr",
+  "caveat": "Situs resmi: indexing GARUDA, SINTA, DOAJ, SCOPUS; APC Rp5 jt (DOAJ). Q1 CiteScore Law, Q2 SJR.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.unnes.ac.id/journals/lslr"
+ },
+ {
+  "name": "Yustisia",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Fakultas Hukum Universitas Sebelas Maret",
+  "date": "3×/tahun (Apr, Agu, Des)",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "USD 200 / Rp1.500.000",
+  "web": "https://jurnal.uns.ac.id/yustisia/pages/view/citedness",
+  "submit": "https://jurnal.uns.ac.id/yustisia/pages/view/citedness",
+  "caveat": "Scopus Q1 Law (CiteScore), Q2 SJR; APC USD200 menurut publisher/DOAJ.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalcompass.com/en/journals/yustisia-08520941.html"
+ },
+ {
+  "name": "Jurnal Ilmu Sosial dan Ilmu Politik (JSP)",
+  "type": "Jurnal",
+  "fields": [
+   "Sosial, Politik & Hukum"
+  ],
+  "q": "Q2",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "FISIPOL Universitas Gadjah Mada",
+  "date": "3×/tahun (Mar, Jul, Nov)",
+  "timeline": "Submit→terbit ±12 minggu",
+  "cost": "Rp1.000.000/artikel",
+  "web": "https://fisipol.ugm.ac.id/en/fisipols-jsp-is-now-internationally-indexed/",
+  "submit": "https://fisipol.ugm.ac.id/en/fisipols-jsp-is-now-internationally-indexed/",
+  "caveat": "Scopus Q2 Sociology & Political Science; APC Rp1 jt (DOAJ). Web resmi jurnal via jurnal.ugm.ac.id/jsp (tercantum di situs UGM).",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://journalindexes.com/jurnal-ilmu-sosial-dan-ilmu-politik-14104946/"
+ },
+ {
+  "name": "Carbon Neutrality",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Springer / Shanghai Jiao Tong University",
+  "date": "Rolling",
+  "timeline": "~10 minggu submit-publikasi (DOAJ)",
+  "cost": "APC berlaku untuk submit ≥1 Okt 2026; nominal cek situs resmi",
+  "web": "https://link.springer.com/journal/43979/how-to-publish-with-us",
+  "submit": "https://link.springer.com/journal/43979/how-to-publish-with-us",
+  "caveat": "APC ditanggung SJTU hanya untuk submit sebelum 1 Okt 2026 menurut halaman Springer; WoS-ESCI Q1.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://researchramp.com/carbon-emissions-carbon-neutrality-and-climate-policy.html"
+ },
+ {
+  "name": "Biofuel Research Journal",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Alpha Creation Enterprise / Green Wave Publishing",
+  "date": "Rolling",
+  "timeline": "~8 minggu submit-publikasi",
+  "cost": "Rp0 (no APC)",
+  "web": "https://www.biofueljournal.com",
+  "submit": "https://www.biofueljournal.com",
+  "caveat": "Biofuel/bioteknologi/lingkungan; WoS-ESCI.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/biofuel-research-journal-22928782/"
+ },
+ {
+  "name": "Biodiversitas — Journal of Biological Diversity",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q2",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Sebelas Maret (UNS)",
+  "date": "Rolling",
+  "timeline": "Review ~6 minggu",
+  "cost": "USD 320",
+  "web": "https://smujo.id/biodiv/",
+  "submit": "https://smujo.id/biodiv/",
+  "caveat": "Scopus Q2, SINTA 1 (profil SINTA); APC tercatat USD 250-320, konfirmasi situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scopus.com/sourceid/21100332431?origin=sourceInfo&zone=refpointrank"
+ },
+ {
+  "name": "Jurnal Pengelolaan Sumberdaya Alam dan Lingkungan (JPSL)",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "IPB University",
+  "date": "Rolling",
+  "timeline": "6 edisi/tahun",
+  "cost": "Rp3.000.000",
+  "web": "http://journal.ipb.ac.id/index.php/jpsl&",
+  "submit": "https://submission2-journal.ipb.ac.id/jpsl",
+  "caveat": "Scopus Q3 (Scimago), SINTA 1 s.d. Vol.13 No.4 2027; waiver APC bersyarat.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.ipb.ac.id/index.php/jpsl/announcement/view/337"
+ },
+ {
+  "name": "BIOTROPIA — The Southeast Asian Journal of Tropical Biology",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "SEAMEO BIOTROP",
+  "date": "Rolling",
+  "timeline": "Rolling; cek situs resmi",
+  "cost": "Rp0 (no submission/publication charge)",
+  "web": "https://journal.biotrop.org/index.php/biotropia/",
+  "submit": "https://journal.biotrop.org/index.php/biotropia/about/submissions",
+  "caveat": "Scopus sejak 2012 menurut situs resmi; sertifikat language editing wajib untuk naskah diterima.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.biotrop.org/index.php/biotropia/focus"
+ },
+ {
+  "name": "Makara Journal of Science",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Indonesia",
+  "date": "Rolling",
+  "timeline": "Keputusan proses review ≤14 hari awal",
+  "cost": "APC mulai submit 1 Jul 2025; nominal cek situs resmi",
+  "web": "https://scholarhub.ui.ac.id/science/",
+  "submit": "https://scholarhub.ui.ac.id/science/",
+  "caveat": "Material/fisika/kimia/biologi; Scopus Q3-Q4 tergantung kategori, WoS-ESCI.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://scholarhub.ui.ac.id/science/about.html"
+ },
+ {
+  "name": "Jurnal Kesehatan Lingkungan (Journal of Environmental Health)",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "Universitas Airlangga",
+  "date": "Rolling",
+  "timeline": "~112 hari submit-publikasi",
+  "cost": "Konflik data: DOAJ no APC vs tercatat Rp1.500.000",
+  "web": "https://e-journal.unair.ac.id/JKL",
+  "submit": "https://e-journal.unair.ac.id/JKL",
+  "caveat": "SINTA 1 di profil SINTA (situs jurnal menyebut SINTA-2); konfirmasi APC ke editor sebelum submit.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://sinta.kemdiktisaintek.go.id/journals/profile/4030"
+ },
+ {
+  "name": "Indonesian Journal of Urban and Environmental Technology",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q2",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Trisakti",
+  "date": "Rolling",
+  "timeline": "2 edisi/tahun (Apr & Okt)",
+  "cost": "USD 440 (2025-2026); USD 850 mulai 1 Jan 2027",
+  "web": "http://e-journal.trisakti.ac.id/index.php/urbanenvirotech/homelama",
+  "submit": "http://e-journal.trisakti.ac.id/index.php/urbanenvirotech/homelama",
+  "caveat": "Scopus Q2, SINTA 2; pengumuman penutupan sementara submission — cek status terbaru.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "http://e-journal.trisakti.ac.id/index.php/urbanenvirotech/homelama"
+ },
+ {
+  "name": "HAYATI Journal of Biosciences",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "IPB University",
+  "date": "Rolling",
+  "timeline": "~24 minggu submit-publikasi",
+  "cost": "Rp3.500.000 / USD 300",
+  "web": "http://journal.ipb.ac.id/index.php/hayati",
+  "submit": "http://journal.ipb.ac.id/index.php/hayati",
+  "caveat": "Scopus Q3, SINTA 1 menurut portal IPB; APC tercatat Rp3-3,5 jt.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scimagojr.com/journalrank.php?country=ID&category=1101"
+ },
+ {
+  "name": "Indonesian Journal of Chemistry",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Gadjah Mada",
+  "date": "Rolling",
+  "timeline": "~5 minggu submit-publikasi",
+  "cost": "USD 300",
+  "web": "https://journal.ugm.ac.id/ijc/pages/view/indexing",
+  "submit": "https://journal.ugm.ac.id/ijc/pages/view/indexing",
+  "caveat": "Scopus Q3, SINTA 1, WoS-ESCI menurut halaman indexing resmi UGM.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://journal.ugm.ac.id/ijc/pages/view/indexing"
+ },
+ {
+  "name": "CCS Chemistry",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Chinese Chemical Society",
+  "date": "Rolling",
+  "timeline": "~10 minggu submit-publikasi",
+  "cost": "Rp0 (no APC)",
+  "web": "https://www.chinesechemsoc.org/journal/ccschem",
+  "submit": "https://www.chinesechemsoc.org/journal/ccschem",
+  "caveat": "Kimia/material; WoS-ESCI Q1, selektif.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/ccs-chemistry-20965745/"
+ },
+ {
+  "name": "Chinese Journal of Population, Resources and Environment",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "KeAi Communications",
+  "date": "Rolling",
+  "timeline": "~20 minggu submit-publikasi",
+  "cost": "Rp0 (no APC)",
+  "web": "https://www.keaipublishing.com/en/journals/chinese-journal-of-population-resources-and-environment/",
+  "submit": "https://www.keaipublishing.com/en/journals/chinese-journal-of-population-resources-and-environment/",
+  "caveat": "Lingkungan/sumberdaya/pembangunan berkelanjutan; WoS-ESCI.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.journalindexes.com/chinese-journal-of-population-resources-and-environment-20969589/"
+ },
+ {
+  "name": "Perspectives in Ecology and Conservation",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Elsevier / Brazilian Association for Ecological Science and Conservation",
+  "date": "Rolling",
+  "timeline": "Submit-acceptance ~202 hari",
+  "cost": "Rp0 (didukung Boticário Group Foundation)",
+  "web": "https://www.sciencedirect.com/journal/perspectives-in-ecology-and-conservation",
+  "submit": "https://www.sciencedirect.com/journal/perspectives-in-ecology-and-conservation",
+  "caveat": "Ekologi/konservasi konseptual; tanpa biaya penulis menurut ScienceDirect.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scimagojr.com/journalvalue.php?category=2309&area=2300&order=est_apc&ord=desc"
+ },
+ {
+  "name": "Silva Fennica",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q2",
+  "free": 0,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Finnish Society of Forest Science",
+  "date": "Rolling",
+  "timeline": "Review ~3 bulan",
+  "cost": "EUR 600 (upper-middle income, termasuk Indonesia)",
+  "web": "https://www.silvafennica.fi/",
+  "submit": "https://www.silvafennica.fi/",
+  "caveat": "Kehutanan; WoS-SCIE Q2; APC waiver hanya low/lower-middle income.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://metsatiede.org/en/publications/silva-fennica/"
+ },
+ {
+  "name": "iForest — Biogeosciences and Forestry",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q2",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "SISEF (Italia)",
+  "date": "Rolling",
+  "timeline": "Review >12 minggu",
+  "cost": "Rp0 (no APC)",
+  "web": "https://iforest.sisef.org/",
+  "submit": "https://iforest.sisef.org/",
+  "caveat": "Kehutanan/ekologi hutan; WoS-SCIE Q2 menurut situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://iforest.sisef.org/static/"
+ },
+ {
+  "name": "Ethnobotany Research and Applications",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Ilia State University (Georgia)",
+  "date": "Rolling",
+  "timeline": "Rolling; cek situs resmi",
+  "cost": "Rp0 (no APC)",
+  "web": "http://www.ethnobotanyjournal.org",
+  "submit": "http://www.ethnobotanyjournal.org",
+  "caveat": "Etnobotani/tanaman obat; Scopus Q1 kategori tertentu, Q2 Plant Science.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "http://www.ethnobotanyjournal.org"
+ },
+ {
+  "name": "Environmental Health Perspectives",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis belum pasti",
+  "org": "American Chemical Society (ACS Publications)",
+  "date": "Rolling",
+  "timeline": "Median submit-acceptance ~146 hari",
+  "cost": "APC di-waive untuk submit s.d. akhir 2026",
+  "web": "https://connect.acspubs.org/Introducing-EHP",
+  "submit": "https://connect.acspubs.org/Introducing-EHP",
+  "caveat": "Kesehatan lingkungan/toksikologi; waiver APC hanya s.d. akhir 2026, setelah itu berbayar.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://connect.acspubs.org/Introducing-EHP"
+ },
+ {
+  "name": "Orbital — The Electronic Journal of Chemistry",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q3",
+  "free": 1,
+  "island": "Luar Negeri",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "Universidade Federal de Mato Grosso do Sul (Brasil)",
+  "date": "Rolling",
+  "timeline": "~10 minggu submit-publikasi",
+  "cost": "Rp0 (Diamond OA)",
+  "web": "https://periodicos.ufms.br/index.php/orbital/about",
+  "submit": "https://periodicos.ufms.br/index.php/orbital/about/submissions",
+  "caveat": "Kimia/material; Scopus Q3-Q4, WoS-ESCI Q4.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "WoS"
+  ],
+  "index_verified": true,
+  "index_source": "https://periodicos.ufms.br/index.php/orbital/about"
+ },
+ {
+  "name": "Jurnal Ilmu Pertanian Indonesia (JIPI)",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan",
+   "Unverified — Hati-hati"
+  ],
+  "q": "SINTA 2",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "IPB University",
+  "date": "Rolling",
+  "timeline": "~20 minggu submit-publikasi",
+  "cost": "Rp800.000 (WNI) / USD 75",
+  "web": "https://journal.ipb.ac.id/JIPI",
+  "submit": "https://journal.ipb.ac.id/JIPI",
+  "caveat": "SINTA 2 terverifikasi di situs resmi; klaim Google Scholar belum terverifikasi independen — hati-hati.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": false,
+  "index_source": "https://journal.ipb.ac.id/JIPI"
+ },
+ {
+  "name": "Indonesian Journal of Applied Physics (IJAP)",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "SINTA 1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Sebelas Maret (UNS)",
+  "date": "Rolling",
+  "timeline": "~12 minggu submit-publikasi",
+  "cost": "Rp1.500.000",
+  "web": "https://jurnal.uns.ac.id/ijap/about/submissions",
+  "submit": "https://jurnal.uns.ac.id/ijap/about/submissions",
+  "caveat": "Fisika terapan/material/geofisika; SINTA 1 + Google Scholar di profil SINTA; diskon 50% kolaborasi LN.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Google Scholar",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://sinta.kemdiktisaintek.go.id/journals/profile/1710"
+ },
+ {
+  "name": "ASEAN Journal of Science and Engineering (AJSE)",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q1",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Pendidikan Indonesia (UPI)",
+  "date": "Rolling",
+  "timeline": "Rolling; cek situs resmi",
+  "cost": "USD 1.000 mulai Jan 2027",
+  "web": "https://ajse.upi.edu/index.php/ajse/ArticleProcessingCharge",
+  "submit": "https://ajse.upi.edu/index.php/ajse/ArticleProcessingCharge",
+  "caveat": "Kimia/teknik kimia/material; Scopus Q1, APC naik Jan 2027.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scopus.com/sourceid/21101152131?origin=sourceInfo&zone=refpointrank"
+ },
+ {
+  "name": "Molekul",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q4",
+  "free": 0,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Berbayar",
+  "org": "Universitas Jenderal Soedirman",
+  "date": "Rolling",
+  "timeline": "Review ~4 minggu",
+  "cost": "Rp2.500.000 (Indonesia) / USD 250",
+  "web": "http://jos.unsoed.ac.id/index.php/jm/guidelines",
+  "submit": "http://jos.unsoed.ac.id/index.php/jm/guidelines",
+  "caveat": "Kimia/material/lingkungan; APC tercatat bervariasi Rp1,25-2,5 jt, pakai angka situs resmi.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "Google Scholar"
+  ],
+  "index_verified": true,
+  "index_source": "https://www.scimagojr.com/journalvalue.php?country=ID&order=publisher&ord=asc&category=1601"
+ },
+ {
+  "name": "Reinwardtia",
+  "type": "Jurnal",
+  "fields": [
+   "Sains Alam & Lingkungan"
+  ],
+  "q": "Q4",
+  "free": 1,
+  "island": "Jawa",
+  "cat": "Jurnal",
+  "status": "Gratis terkonfirmasi",
+  "org": "BRIN Publishing",
+  "date": "Rolling",
+  "timeline": "~12 minggu submit-publikasi",
+  "cost": "Rp0 (Diamond OA)",
+  "web": "https://biologyjournal.brin.go.id/index.php/reinwardtia/about",
+  "submit": "https://biologyjournal.brin.go.id/index.php/reinwardtia/about",
+  "caveat": "Botani/taksonomi; Scopus Q4, SINTA 1 menurut situs resmi BRIN.",
+  "src": "Riset terindeks 23 Des 2026",
+  "index": [
+   "Scopus",
+   "SINTA"
+  ],
+  "index_verified": true,
+  "index_source": "https://biologyjournal.brin.go.id/index.php/reinwardtia/about"
+ }
+]

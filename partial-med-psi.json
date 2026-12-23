@@ -1,0 +1,1052 @@
+[
+  {
+    "name": "Medical Journal of Indonesia",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": "Scopus Q3",
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Faculty of Medicine, Universitas Indonesia",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "USD 300-400 (pihak ketiga)",
+    "web": "http://mji.ui.ac.id/journal/index.php/mji/aboutbrief",
+    "submit": "http://mji.ui.ac.id/journal/index.php/mji/aboutbrief",
+    "caveat": "Scopus/ESCI-WoS/SINTA dinyatakan dokumen resmi jurnal; kuartil CiteScore Q3 (SJR Q4). Tanpa submission fee, publication fee bila diterima; nominal pihak ketiga, verifikasi ulang.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "SINTA",
+      "Google Scholar"
+    ],
+    "index_verified": true,
+    "index_source": "https://mji.ui.ac.id/journal/index.php/mji/article/download/8880/2824/75021"
+  },
+  {
+    "name": "Acta Medica Indonesiana",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "Indonesian Society of Internal Medicine",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Belum diketahui — cek situs resmi",
+    "web": "https://www.actamedindones.org/index.php/ijim/about",
+    "submit": "https://www.actamedindones.org/index.php/ijim/about",
+    "caveat": "Situs resmi: PubMed/MEDLINE, Scopus, ESCI WoS, SINTA 1. Kuartil tidak konsisten antar kategori; APC belum ditemukan.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "PubMed",
+      "SINTA",
+      "Google Scholar"
+    ],
+    "index_verified": true,
+    "index_source": "https://www.actamedindones.org/index.php/ijim/about"
+  },
+  {
+    "name": "Indonesian Journal of Health Administration (JAKI)",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Universitas Airlangga",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "APC berlaku mulai submit 1 Aug 2026, nominal belum ditemukan",
+    "web": "https://e-journal.unair.ac.id/JAKI/announcement",
+    "submit": "https://e-journal.unair.ac.id/JAKI/announcement",
+    "caveat": "Pengumuman resmi: Scopus sejak 31 Dec 2022, SINTA-1. Dulu gratis; APC untuk manuskrip diterima mulai submit 1 Aug 2026.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "SINTA"
+    ],
+    "index_verified": true,
+    "index_source": "https://e-journal.unair.ac.id/JAKI/announcement"
+  },
+  {
+    "name": "The Indonesian Journal of Public Health",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan",
+      "Unverified — Hati-hati"
+    ],
+    "q": "Scopus Q4",
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Universitas Airlangga",
+    "date": "Rolling",
+    "timeline": "Terbit 3x/tahun (Apr, Agu, Des)",
+    "cost": "Rp1.250.000 (DOAJ/pihak ketiga)",
+    "web": "https://e-journal.unair.ac.id/IJPH/gateway/plugin/WebFeedGatewayPlugin/rss2",
+    "submit": "https://e-journal.unair.ac.id/IJPH/gateway/plugin/WebFeedGatewayPlugin/rss2",
+    "caveat": "UNVERIFIED: klaim Scopus Q4 hanya pihak ketiga; situs resmi yang ditemukan hanya menyebut SINTA2/DOAJ. Cek Scopus sebelum submit.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "SINTA"
+    ],
+    "index_verified": false,
+    "index_source": ""
+  },
+  {
+    "name": "Kesmas: Jurnal Kesehatan Masyarakat Nasional",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": "Scopus Q3",
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Faculty of Public Health, Universitas Indonesia",
+    "date": "Rolling",
+    "timeline": "Estimasi submit-publikasi 60-90 hari; kuartalan",
+    "cost": "USD 350 + pajak 11%",
+    "web": "https://scholarhub.ui.ac.id/kesmas/",
+    "submit": "https://scholarhub.ui.ac.id/kesmas/",
+    "caveat": "Situs resmi: SINTA-1, Scopus sejak 2016, Q3 menurut FKM UI. APC USD 350 di luar pajak/proofreading (USD 250 staf FKM UI).",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "SINTA"
+    ],
+    "index_verified": true,
+    "index_source": "https://scholarhub.ui.ac.id/kesmas/about.html"
+  },
+  {
+    "name": "Indonesian Journal of Pharmacy",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": "Scopus Q2",
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Faculty of Pharmacy, Universitas Gadjah Mada",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "USD 320",
+    "web": "https://journal.ugm.ac.id/v3/IJP/1",
+    "submit": "https://journal.ugm.ac.id/v3/IJP/about/submissions",
+    "caveat": "Situs resmi: Scopus sejak 2018. Kuartil CiteScore Q2 pihak ketiga (SJR Q3). APC USD 320 untuk manuskrip diterima mulai Mei 2025.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "SINTA",
+      "Google Scholar"
+    ],
+    "index_verified": true,
+    "index_source": "https://journal.ugm.ac.id/v3/IJP/about/submissions"
+  },
+  {
+    "name": "Jurnal Keperawatan Padjadjaran",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": "Scopus Q4",
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Faculty of Nursing, Universitas Padjadjaran",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "USD 250",
+    "web": "https://jkp.fkep.unpad.ac.id/index.php/jkp/announcement",
+    "submit": "https://jkp.fkep.unpad.ac.id/index.php/jkp/announcement",
+    "caveat": "Pengumuman resmi terindeks Scopus (Q4 pihak ketiga). APC naik USD 200 menjadi USD 250 mulai Issue 14 No.3 Dec 2026.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus"
+    ],
+    "index_verified": true,
+    "index_source": "https://jkp.fkep.unpad.ac.id/index.php/jkp/announcement"
+  },
+  {
+    "name": "Althea Medical Journal",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": "Scopus Q4",
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "Faculty of Medicine, Universitas Padjadjaran",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Belum diketahui — cek situs resmi",
+    "web": "https://journal.fk.unpad.ac.id/index.php/amj/index",
+    "submit": "https://journal.fk.unpad.ac.id/index.php/amj/index",
+    "caveat": "Situs resmi: SINTA 2, DOAJ, Scopus (Q4 pihak ketiga). Sejak Mar 2024 fokus aging/wellness/kardiovaskular/kanker/imun/muskuloskeletal. APC belum ditemukan.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "SINTA"
+    ],
+    "index_verified": true,
+    "index_source": "https://journal.fk.unpad.ac.id/index.php/amj/index"
+  },
+  {
+    "name": "Paediatrica Indonesiana",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "Indonesian Pediatric Society",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Belum diketahui — cek situs resmi",
+    "web": "https://paediatricaindonesiana.org/index.php/paediatrica-indonesiana",
+    "submit": "https://paediatricaindonesiana.org/index.php/paediatrica-indonesiana",
+    "caveat": "Situs resmi: Scopus, Clarivate ESCI/WoS, Google Scholar. Kuartil dan APC belum ditemukan.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "Google Scholar"
+    ],
+    "index_verified": true,
+    "index_source": "https://paediatricaindonesiana.org/index.php/paediatrica-indonesiana"
+  },
+  {
+    "name": "Indonesian Journal of Clinical Pathology and Medical Laboratory",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": "Scopus Q4",
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Indonesian Association of Clinical Pathology and Laboratory Medicine",
+    "date": "Rolling",
+    "timeline": "Terbit 3x/tahun (Mar, Jul, Nov)",
+    "cost": "Rp2.000.000 (pihak ketiga)",
+    "web": "http://indonesianjournalofclinicalpathology.org/index.php/patologi/index",
+    "submit": "http://indonesianjournalofclinicalpathology.org/index.php/patologi/index",
+    "caveat": "Situs resmi mengumumkan diterima Scopus Jan 2024; halaman Scopus coverage 2020-2026, Q4/SINTA 2 pihak ketiga. APC Rp2 jt pihak ketiga, verifikasi ulang.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "SINTA"
+    ],
+    "index_verified": true,
+    "index_source": "https://www.scopus.com/sourceid/21101209913?origin=sourceInfo&zone=refpointrank"
+  },
+  {
+    "name": "Media Kesehatan Masyarakat Indonesia (MKMI)",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": "Scopus Q4",
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Faculty of Public Health, Hasanuddin University",
+    "date": "Rolling",
+    "timeline": "Kuartalan",
+    "cost": "USD 250",
+    "web": "https://scholarhub.unhas.ac.id/mkmi/about.html",
+    "submit": "https://scholarhub.unhas.ac.id/mkmi/about.html",
+    "caveat": "Situs resmi: Scopus 2023, SINTA 1 sejak 2024, APC USD 250. Q4 pihak ketiga.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "SINTA"
+    ],
+    "index_verified": true,
+    "index_source": "https://scholarhub.unhas.ac.id/mkmi/about.html"
+  },
+  {
+    "name": "The Indonesian Journal of Occupational Safety and Health (IJOSH)",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": "Scopus Q3",
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Universitas Airlangga",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "APC ada, nominal belum ditemukan",
+    "web": "https://e-journal.unair.ac.id/IJOSH/announcement",
+    "submit": "https://e-journal.unair.ac.id/IJOSH/announcement",
+    "caveat": "Pengumuman resmi diterima Scopus 14 Oct 2023, SINTA 2. CiteScore Q3 pihak ketiga (SJR Q4).",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "SINTA"
+    ],
+    "index_verified": true,
+    "index_source": "https://e-journal.unair.ac.id/IJOSH/announcement/view/912"
+  },
+  {
+    "name": "Bulletin of the World Health Organization",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": null,
+    "free": 1,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis terkonfirmasi",
+    "org": "World Health Organization",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Rp0",
+    "web": "https://www.who.int/publications/journals/bulletin",
+    "submit": "https://www.who.int/publications/journals/bulletin/contributors/guidelines-for-contributors",
+    "caveat": "WHO resmi: fully open access, tanpa APC, terindeks WoS dan MEDLINE. Klaim Scopus Q1 pihak ketiga tidak dimasukkan.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "WoS",
+      "PubMed"
+    ],
+    "index_verified": true,
+    "index_source": "https://www.who.int/publications/journals/bulletin/about"
+  },
+  {
+    "name": "Eastern Mediterranean Health Journal",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": "Scopus Q2",
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "WHO Regional Office for the Eastern Mediterranean",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Belum diketahui — cek situs resmi",
+    "web": "https://www.emro.who.int/emh-journal/eastern-mediterranean-health-journal/about-the-journal.html",
+    "submit": "https://www.emro.who.int/emh-journal/eastern-mediterranean-health-journal/about-the-journal.html",
+    "caveat": "WHO EMRO resmi: MEDLINE/PubMed, SCIE/SSCI WoS, Scopus (Q2 pihak ketiga). APC belum ditemukan, jangan asumsikan gratis.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "PubMed"
+    ],
+    "index_verified": true,
+    "index_source": "https://www.emro.who.int/emh-journal/authors/publication-information.html"
+  },
+  {
+    "name": "Journal of Korean Medical Science",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": "Scopus Q1",
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Korean Academy of Medical Sciences",
+    "date": "Rolling",
+    "timeline": "Acceptance rate 2025: 8,9%",
+    "cost": "KRW 900.000",
+    "web": "https://pc.jkms.org/",
+    "submit": "https://pc.jkms.org/",
+    "caveat": "Dokumen resmi jurnal: MEDLINE/PubMed, WoS SCIE, Scopus. Q1 dan APC KRW 900rb pihak ketiga.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "PubMed",
+      "Google Scholar"
+    ],
+    "index_verified": true,
+    "index_source": "https://jkms.org/src/JKMS-Aims-202605.pdf"
+  },
+  {
+    "name": "Singapore Medical Journal",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "Singapore Medical Association / Wolters Kluwer Medknow",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Belum diketahui; APC pernah di-waive untuk anggota SMA",
+    "web": "https://www.sma.org.sg/news/2022/December/Highlights-from-the-Honorary-Secretary-83",
+    "submit": "https://www.sma.org.sg/news/2022/December/Highlights-from-the-Honorary-Secretary-83",
+    "caveat": "NLM Catalog: di MEDLINE sejak 1965. Klaim Scopus/WoS/no APC pihak ketiga belum dimasukkan sebagai terverifikasi. Bulanan.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "PubMed"
+    ],
+    "index_verified": true,
+    "index_source": "https://www.ncbi.nlm.nih.gov/nlmcatalog?term=\"Singapore%20Med%20J\"[Title%20Abbreviation]"
+  },
+  {
+    "name": "Cureus: Journal of Medical Science",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Online",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "Springer Nature / Cureus Inc.",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Gratis bersyarat; editing berbayar dapat diwajibkan (pihak ketiga ~USD 385-400)",
+    "web": "https://www.cureus.com/faq",
+    "submit": "https://www.cureus.com/faq",
+    "caveat": "FAQ resmi: PubMed Central/PubMed/Google Scholar; TIDAK terindeks WoS saat ini dan tidak di Scopus. Gratis hanya bila syarat terpenuhi.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "PubMed",
+      "Google Scholar"
+    ],
+    "index_verified": true,
+    "index_source": "https://www.cureus.com/faq"
+  },
+  {
+    "name": "BMJ Evidence-Based Medicine",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "BMJ",
+    "date": "Rolling",
+    "timeline": "Bimonthly",
+    "cost": "Model subscription/hybrid; APC OA belum ditemukan",
+    "web": "https://ebm.bmj.com/pages/about",
+    "submit": "https://ebm.bmj.com/pages/about",
+    "caveat": "BMJ resmi: WoS SCIE/ESCI, MEDLINE, Scopus. Subscription dengan opsi hybrid OA; biaya rute subscription cek situs resmi.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "PubMed",
+      "Google Scholar"
+    ],
+    "index_verified": true,
+    "index_source": "https://ebm.bmj.com/pages/about"
+  },
+  {
+    "name": "PLOS Medicine",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": "Scopus Q1",
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "Public Library of Science",
+    "date": "Rolling",
+    "timeline": "Acceptance-publikasi ~6 minggu",
+    "cost": "Tanpa APC via CAP untuk institusi anggota; non-member dikenai fee (nominal belum ditemukan)",
+    "web": "https://journals.plos.org/plosmedicine/s/journal-information",
+    "submit": "https://journals.plos.org/plosmedicine/s/submission-guidelines",
+    "caveat": "PLOS resmi: PubMed, Scopus, WoS, MEDLINE. Model Community Action Publishing menggantikan APC; cek status institusi. Q1 pihak ketiga.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "PubMed",
+      "Google Scholar"
+    ],
+    "index_verified": true,
+    "index_source": "https://journals.plos.org/plosmedicine/s/journal-information"
+  },
+  {
+    "name": "Malaysian Family Physician",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": "Scopus Q2",
+    "free": 1,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis terkonfirmasi",
+    "org": "Academy of Family Physicians of Malaysia",
+    "date": "Rolling",
+    "timeline": "Continuous publication sejak Jan 2023",
+    "cost": "Rp0 (diamond OA, pihak ketiga mengutip situs resmi)",
+    "web": "https://e-mfp.org/about-us/",
+    "submit": "https://e-mfp.org/about-us/",
+    "caveat": "Situs resmi: WoS ESCI, Scopus, PubMed Central, Google Scholar. CiteScore Q2 pihak ketiga (SJR Q3). Tanpa publication fee menurut pihak ketiga/DOAJ — verifikasi ulang sebelum submit.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "PubMed",
+      "Google Scholar"
+    ],
+    "index_verified": true,
+    "index_source": "https://e-mfp.org/about-us/"
+  },
+  {
+    "name": "Hong Kong Medical Journal",
+    "type": "Jurnal",
+    "fields": [
+      "Kedokteran, Farmasi & Kesehatan"
+    ],
+    "q": "Scopus Q2",
+    "free": 1,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis terkonfirmasi",
+    "org": "Hong Kong Academy of Medicine Press",
+    "date": "Rolling",
+    "timeline": "Bimonthly; ~10 minggu submit-publikasi (pihak ketiga)",
+    "cost": "Rp0",
+    "web": "https://www.hkmj.org/overview",
+    "submit": "https://www.hkamedtrack.org/hkmj/guide_for_author",
+    "caveat": "Situs resmi: MEDLINE, SCIE WoS, Scopus. Panduan penulis resmi: tanpa submission/page charges (warna cetak berbayar). CiteScore Q2 pihak ketiga (SJR Q3).",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "PubMed"
+    ],
+    "index_verified": true,
+    "index_source": "https://www.hkmj.org/overview"
+  },
+  {
+    "name": "Psikohumaniora: Jurnal Penelitian Psikologi",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Faculty of Psychology and Health, UIN Walisongo Semarang",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Rp7.500.000 (Vol.11/2026); Rp10.000.000 mulai Vol.12/2027",
+    "web": "https://journal.walisongo.ac.id/index.php/psikohumaniora",
+    "submit": "https://journal.walisongo.ac.id/index.php/Psikohumaniora/about/submissions",
+    "caveat": "Situs resmi: Scopus sejak diterima 17 Mar 2022 (Source-ID 21101090010), SINTA 1. APC resmi terbaru di luar proofreading; halaman submit lama menyebut angka lebih rendah.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "SINTA",
+      "Google Scholar"
+    ],
+    "index_verified": true,
+    "index_source": "https://journal.walisongo.ac.id/index.php/Psikohumaniora/about/"
+  },
+  {
+    "name": "Jurnal Pengukuran Psikologi dan Pendidikan Indonesia (JP3I)",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi"
+    ],
+    "q": "Scopus Q4",
+    "free": 1,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Gratis terkonfirmasi",
+    "org": "UIN Syarif Hidayatullah Jakarta",
+    "date": "Rolling",
+    "timeline": "~16 minggu (pihak ketiga)",
+    "cost": "Rp0 (diamond OA/DOAJ)",
+    "web": "https://journal.uinjkt.ac.id/index.php/jp3i/article/download/i/pdf",
+    "submit": "https://journal.uinjkt.ac.id/index.php/jp3i/article/download/i/pdf",
+    "caveat": "Halaman Scopus: coverage 2019-2026, CiteScore 0,7 Q4. SINTA 1 dan tanpa APC menurut editorial jurnal/DOAJ pihak ketiga — verifikasi ulang. Fokus psikometri/pengukuran.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "SINTA"
+    ],
+    "index_verified": true,
+    "index_source": "https://www.scopus.com/sourceid/21101146415?origin=sourceInfo&zone=refpointrank"
+  },
+  {
+    "name": "Jurnal Psikologi (Universitas Gadjah Mada)",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi",
+      "Unverified — Hati-hati"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Faculty of Psychology, Universitas Gadjah Mada",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Rp1.500.000 (pihak ketiga/DOAJ)",
+    "web": "https://journal.ugm.ac.id/jpsi",
+    "submit": "https://journal.ugm.ac.id/jpsi",
+    "caveat": "UNVERIFIED untuk Scopus/PsycINFO: situs resmi menyebut SINTA 2, ACI, DOAJ, Dimensions; klaim Scopus/PsycINFO bertentangan antar pihak ketiga.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "SINTA"
+    ],
+    "index_verified": false,
+    "index_source": ""
+  },
+  {
+    "name": "Humanitas: Indonesian Psychological Journal",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi",
+      "Unverified — Hati-hati"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Universitas Ahmad Dahlan",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "USD 100 (pihak ketiga)",
+    "web": "http://journal1.uad.ac.id/index.php/Humanitas/index",
+    "submit": "http://journal1.uad.ac.id/index.php/Humanitas/index",
+    "caveat": "UNVERIFIED: situs resmi hanya DOAJ/Dimensions/Google Scholar/SINTA/Garuda, tanpa Scopus/WoS/PsycINFO.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Google Scholar",
+      "SINTA"
+    ],
+    "index_verified": false,
+    "index_source": ""
+  },
+  {
+    "name": "ANIMA Indonesian Psychological Journal",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi",
+      "Unverified — Hati-hati"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Indonesia",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "Faculty of Psychology, Universitas Surabaya",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Belum diketahui — cek situs resmi",
+    "web": "https://journal.ubaya.ac.id/index.php/jpa/editorial-board",
+    "submit": "https://journal.ubaya.ac.id/index.php/jpa/editorial-board",
+    "caveat": "UNVERIFIED: bukti ditemukan SINTA 2 dan halaman citedness in Scopus, bukan pernyataan terindeks Scopus/WoS/PsycINFO.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "SINTA"
+    ],
+    "index_verified": false,
+    "index_source": ""
+  },
+  {
+    "name": "Psychological Bulletin",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "American Psychological Association",
+    "date": "Rolling",
+    "timeline": "Bulanan; rata-rata first decision 42 hari",
+    "cost": "Belum diketahui; open access offered",
+    "web": "http://www.apa.org/pubs/journals/bul",
+    "submit": "https://www.apa.org/pubs/journals/bul/submit",
+    "caveat": "Record APA PsycNet menunjukkan PsycINFO. Hanya sintesis riset/meta-analisis. APC belum ditemukan.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "PsycINFO"
+    ],
+    "index_verified": true,
+    "index_source": "https://psycnet.apa.org/record/2028-64654-004"
+  },
+  {
+    "name": "American Psychologist",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "American Psychological Association",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Belum diketahui; open access offered",
+    "web": "http://www.apa.org/pubs/journals/amp",
+    "submit": "https://www.apa.org/pubs/journals/amp/submit",
+    "caveat": "Record APA PsycNet menunjukkan PsycINFO; situs resmi APA impact factor 6,6. APC belum ditemukan.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "PsycINFO"
+    ],
+    "index_verified": true,
+    "index_source": "https://psycnet.apa.org/record/2023-93500-001"
+  },
+  {
+    "name": "Journal of Personality and Social Psychology",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "American Psychological Association",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Belum diketahui — cek situs resmi APA",
+    "web": "https://psycnet.apa.org/record/2022-26668-001",
+    "submit": "https://psycnet.apa.org/record/2022-26668-001",
+    "caveat": "Record PsycINFO APA untuk artikel jurnal ini (2022). Web yang ditemukan adalah record PsycNet, bukan halaman submit; cari halaman APA sebelum submit.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "PsycINFO"
+    ],
+    "index_verified": true,
+    "index_source": "https://psycnet.apa.org/record/2022-26668-001"
+  },
+  {
+    "name": "Frontiers in Psychology",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Frontiers Media",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "CHF 3.150 (pihak ketiga mengutip situs resmi)",
+    "web": "https://www.frontiersin.org/journals/psychology/about",
+    "submit": "https://www.frontiersin.org/journals/psychology/about",
+    "caveat": "Situs resmi: Scopus, WoS SSCI, PsycINFO, PubMed/PMC. Kuartil tidak dinyatakan di snippet resmi.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "PsycINFO",
+      "PubMed"
+    ],
+    "index_verified": true,
+    "index_source": "https://www.frontiersin.org/journals/psychology/about"
+  },
+  {
+    "name": "BMC Psychology",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "BioMed Central / Springer Nature",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "APC OA, nominal belum ditemukan",
+    "web": "https://link.springer.com/journal/40359?error=cookies_not_supported&code=c8288630-3ed3-4376-9406-20003875ad5c",
+    "submit": "https://link.springer.com/journal/40359?error=cookies_not_supported&code=c8288630-3ed3-4376-9406-20003875ad5c",
+    "caveat": "Springer Nature resmi: PsycINFO, Scopus, SSCI WoS. URL resmi ditemukan dengan parameter cookie; APC cek situs resmi.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "PsycINFO"
+    ],
+    "index_verified": true,
+    "index_source": "https://link.springer.com/journal/40359?error=cookies_not_supported&code=c8288630-3ed3-4376-9406-20003875ad5c"
+  },
+  {
+    "name": "Behavioral Sciences",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi"
+    ],
+    "q": "Scopus Q1",
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "MDPI",
+    "date": "Rolling",
+    "timeline": "Bulanan; first decision ~27,7 hari",
+    "cost": "CHF 2.400",
+    "web": "https://www.mdpi.com/journal/behavsci?gad_source=1",
+    "submit": "https://www.mdpi.com/journal/behavsci/apc",
+    "caveat": "MDPI resmi: Scopus, SSCI WoS, PubMed, PsycInfo; JCR Q1 dan CiteScore Q1 (kategori Ecology/Evolution). APC resmi CHF 2400.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "PsycINFO",
+      "PubMed"
+    ],
+    "index_verified": true,
+    "index_source": "https://www.mdpi.com/journal/behavsci?gad_source=1"
+  },
+  {
+    "name": "BMJ Mental Health",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi"
+    ],
+    "q": null,
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "BMJ",
+    "date": "Rolling",
+    "timeline": "Continuous online publication",
+    "cost": "GBP 3.090",
+    "web": "https://mentalhealth.bmj.com/pages/about",
+    "submit": "https://mentalhealth.bmj.com/pages/about",
+    "caveat": "BMJ resmi: WoS SCIE/ESCI, MEDLINE, Scopus; fully OA dengan APC GBP 3.090. PsycINFO tidak dinyatakan.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "PubMed",
+      "Google Scholar"
+    ],
+    "index_verified": true,
+    "index_source": "https://mentalhealth.bmj.com/pages/about"
+  },
+  {
+    "name": "Current Psychology",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi"
+    ],
+    "q": "Scopus Q1",
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "Springer",
+    "date": "Rolling",
+    "timeline": "Median first decision 55 hari",
+    "cost": "Hybrid; OA pihak ketiga ~USD 3.390, rute subscription cek resmi",
+    "web": "https://link.springer.com/journal/12144?error=cookies_not_supported&code=146e7e06-b295-489b-bcba-3eea17f299d4",
+    "submit": "https://link.springer.com/journal/12144?error=cookies_not_supported&code=146e7e06-b295-489b-bcba-3eea17f299d4",
+    "caveat": "Springer resmi: PsycINFO, SCOPUS, SSCI WoS; hybrid. Q1 pihak ketiga. URL dengan parameter cookie.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [
+      "Scopus",
+      "WoS",
+      "PsycINFO"
+    ],
+    "index_verified": true,
+    "index_source": "https://link.springer.com/journal/12144?error=cookies_not_supported&code=146e7e06-b295-489b-bcba-3eea17f299d4"
+  },
+  {
+    "name": "Collabra: Psychology",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi",
+      "Unverified — Hati-hati"
+    ],
+    "q": "Scopus Q1",
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "University of California Press / SIPS",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "USD 1.450 (waiver/diskon tersedia)",
+    "web": "https://online.ucpress.edu/collabra/pages/About",
+    "submit": "https://online.ucpress.edu/collabra/pages/publicationfees",
+    "caveat": "UNVERIFIED: klaim Scopus Q1/WoS SSCI/PsycINFO pihak ketiga; halaman About resmi yang ditemukan tidak memuat daftar indeks. APC resmi UC Press USD 1.450.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [],
+    "index_verified": false,
+    "index_source": ""
+  },
+  {
+    "name": "Meta-Psychology",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi",
+      "Unverified — Hati-hati"
+    ],
+    "q": null,
+    "free": 1,
+    "island": "Online",
+    "cat": "Jurnal",
+    "status": "Gratis terkonfirmasi",
+    "org": "Linnaeus University Press",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Rp0",
+    "web": "https://open.lnu.se/index.php/metapsychology",
+    "submit": "https://open.lnu.se/index.php/metapsychology/about",
+    "caveat": "UNVERIFIED indeks: situs resmi diamond OA tanpa processing fees, tetapi bukti Scopus/WoS/PsycINFO tidak ditemukan (pihak ketiga hanya DOAJ).",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [],
+    "index_verified": false,
+    "index_source": ""
+  },
+  {
+    "name": "Psychological Science",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi",
+      "Unverified — Hati-hati"
+    ],
+    "q": "Scopus Q1",
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "SAGE / Association for Psychological Science",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Rute subscription pihak ketiga gratis; OA ~USD 3.900",
+    "web": "https://www.journalindexes.com/psychological-science-09567976/",
+    "submit": "https://www.journalindexes.com/psychological-science-09567976/",
+    "caveat": "UNVERIFIED: klaim Scopus Q1/WoS SSCI/PubMed/PsycINFO pihak ketiga; halaman resmi SAGE/APS belum ditemukan.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [],
+    "index_verified": false,
+    "index_source": ""
+  },
+  {
+    "name": "PsyCh Journal",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi",
+      "Unverified — Hati-hati"
+    ],
+    "q": "Scopus Q3",
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Berbayar",
+    "org": "Wiley / Institute of Psychology, Chinese Academy of Sciences",
+    "date": "Rolling",
+    "timeline": "Median first decision 3 hari (Wiley)",
+    "cost": "USD 1.750 (Wiley 2024 flips)",
+    "web": "https://onlinelibrary.wiley.com/journal/20460260",
+    "submit": "https://onlinelibrary.wiley.com/journal/20460260",
+    "caveat": "UNVERIFIED: halaman Wiley resmi menyebut extensive indexing/CiteScore/JIF tanpa daftar indeks di snippet; klaim Scopus Q3/WoS/PsycINFO pihak ketiga.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [],
+    "index_verified": false,
+    "index_source": ""
+  },
+  {
+    "name": "Europe's Journal of Psychology",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi",
+      "Unverified — Hati-hati"
+    ],
+    "q": "Scopus Q2",
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "PsychOpen",
+    "date": "Rolling",
+    "timeline": "Kuartalan; peer review ~225 hari (pihak ketiga)",
+    "cost": "Rp0 menurut DOAJ/pihak ketiga",
+    "web": "https://www.journalindexes.com/europe-s-journal-of-psychology-18410413/",
+    "submit": "https://www.journalindexes.com/europe-s-journal-of-psychology-18410413/",
+    "caveat": "UNVERIFIED: klaim Scopus Q2/WoS ESCI/PubMed dan no APC pihak ketiga mengutip DOAJ/official list; situs resmi jurnal belum ditemukan di hasil pencarian.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [],
+    "index_verified": false,
+    "index_source": ""
+  },
+  {
+    "name": "Asian Journal of Social Psychology",
+    "type": "Jurnal",
+    "fields": [
+      "Psikologi",
+      "Unverified — Hati-hati"
+    ],
+    "q": "Scopus Q2",
+    "free": 0,
+    "island": "Luar Negeri",
+    "cat": "Jurnal",
+    "status": "Gratis belum pasti",
+    "org": "Wiley-Blackwell",
+    "date": "Rolling",
+    "timeline": "Belum diketahui — cek situs resmi",
+    "cost": "Hybrid; OA pihak ketiga EUR 2.083",
+    "web": "https://www.journalindexes.com/asian-journal-of-social-psychology-13672223/",
+    "submit": "https://www.journalindexes.com/asian-journal-of-social-psychology-13672223/",
+    "caveat": "UNVERIFIED: klaim Scopus Q2/WoS SSCI/PsycINFO pihak ketiga; halaman resmi Wiley belum ditemukan.",
+    "src": "Riset terindeks 23 Des 2026",
+    "index": [],
+    "index_verified": false,
+    "index_source": ""
+  }
+]
