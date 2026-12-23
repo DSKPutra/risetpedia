@@ -1,11 +1,11 @@
 {
   "name": "Risetpedia",
   "short_name": "Risetpedia",
-  "description": "Pencari jurnal dan conference legit non-predator 2027",
+  "description": "Ribuan jurnal dan conference legit lintas keilmuan, dashboard, sort, scanner anti-predator",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#0b1f3a",
-  "theme_color": "#0b1f3a",
+  "background_color": "#0b1026",
+  "theme_color": "#0b1026",
   "icons": [
     {
       "src": "icons/icon-192.png",
