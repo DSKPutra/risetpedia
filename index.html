@@ -1,5 +1,6 @@
 <!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Risetpedia — Jurnal & Conference Legit Lintas Keilmuan</title><meta name="theme-color" content="#0b1026">
+<meta property="og:type" content="website"><meta property="og:title" content="Risetpedia — Jurnal & Conference Legit Lintas Keilmuan"><meta property="og:description" content="Pilih kategori keilmuan, jelajahi jurnal dan conference legit non-predator, scanner anti-predator."><meta property="og:url" content="https://risetpedia.vercel.app/"><meta property="og:image" content="https://risetpedia.vercel.app/icons/icon-512.png"><meta name="twitter:card" content="summary">
 <meta name="description" content="Risetpedia: pilih kategori keilmuan, lalu jelajahi jurnal dan conference legit non-predator, sort harga/lokasi/deadline, scanner anti-predator.">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png">
 <link rel="preload" href="katalog.json" as="fetch" crossorigin>
@@ -70,7 +71,7 @@ nav button.on{background:var(--grad);color:#fff}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 </style></head><body>
 <header><div class="wrap">
-<div class="eyebrow mono"><img src="icons/logo.png" alt="Logo Risetpedia" width="44" height="44" style="vertical-align:middle;border-radius:10px;margin-right:8px">Risetpedia · katalog publikasi legit · snapshot 23 Des 2026</div>
+<div class="eyebrow mono"><img src="icons/logo.png" alt="Logo Risetpedia" width="44" height="44" style="vertical-align:middle;border-radius:10px;margin-right:8px">Risetpedia · katalog publikasi legit · snapshot 24 Des 2026</div>
 <h1>Riset<span>pedia</span></h1>
 <p class="sub">Pilih kategori keilmuan dulu — dashboard dan daftar venue yang tampil hanya untuk kategori itu.</p>
 </div></header>
@@ -101,11 +102,11 @@ nav button.on{background:var(--grad);color:#fff}
 <section class="panel" id="catalog" hidden><h2 id="catTitle">Katalog venue</h2>
 <div class="hint">Hanya venue kategori terpilih. Urutkan berdasarkan harga, lokasi terdekat, deadline submit, atau waktu pelaksanaan.</div>
 <div style="height:10px"></div>
-<input type="search" id="q" placeholder="Cari venue, kota, penyelenggara, ISSN…">
+<input type="search" id="q" aria-label="Cari venue" placeholder="Cari venue, kota, penyelenggara, ISSN…">
 <div id="filters"></div>
 <div class="lbl">Urutkan</div>
 <div class="row">
- <select id="sort">
+ <select id="sort" aria-label="Urutkan venue">
   <option value="rel">Paling relevan</option>
   <option value="deadline">Deadline submit terdekat</option>
   <option value="event">Waktu pelaksanaan terdekat</option>
@@ -116,7 +117,7 @@ nav button.on{background:var(--grad);color:#fff}
   <option value="name">Nama A–Z</option>
  </select>
  <button class="btn ghost" id="locBtn" type="button">📍 Pakai lokasi saya</button>
- <select id="citySel"><option value="">Atau pilih kota manual…</option></select>
+ <select id="citySel" aria-label="Pilih kota manual"><option value="">Atau pilih kota manual…</option></select>
 </div>
 <div class="hint" id="locInfo" style="margin-top:8px"></div>
 <div class="count" id="count"></div>
@@ -127,7 +128,7 @@ nav button.on{background:var(--grad);color:#fff}
 <section class="panel" id="scanner"><h2>Scanner &amp; detector anti-predator</h2>
 <div class="hint">Masukkan nama conference/jurnal lengkap, singkatan, atau link website. Scanner memeriksa katalog Risetpedia, jaringan predator yang dikenal, kemiripan domain (lookalike), hosting gratis, dan sinyal nama — lalu memberi skor legitimasi 0–100 beserta laporannya.</div>
 <div style="height:10px"></div>
-<div class="row"><input type="text" id="scanInput" placeholder="mis. waset.org, beei2.org, atau nama venue…"><button class="btn" id="scanBtn" type="button" style="flex:0 0 150px">Scan sekarang</button></div>
+<div class="row"><input type="text" id="scanInput" aria-label="Nama atau URL venue untuk discan" placeholder="mis. waset.org, beei2.org, atau nama venue…"><button class="btn" id="scanBtn" type="button" style="flex:0 0 150px">Scan sekarang</button></div>
 <div id="scanOut"></div>
 <div class="lbl">Self-check manual (centang yang benar, skor menyesuaikan)</div>
 <div id="selfCheck"></div>
