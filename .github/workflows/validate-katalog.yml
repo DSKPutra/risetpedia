@@ -1,0 +1,15 @@
+name: Validate katalog
+on:
+  push:
+    paths: ["katalog.json", "scripts/validate_katalog.py", ".github/workflows/validate-katalog.yml"]
+  pull_request:
+    paths: ["katalog.json", "scripts/validate_katalog.py", ".github/workflows/validate-katalog.yml"]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/validate_katalog.py katalog.json
