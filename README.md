@@ -32,3 +32,16 @@ sendiri sebelum submit atau membayar.
 
 © Dea Saka Kurnia Putra. Dilarang menyalin, mendistribusikan,
 memodifikasi, dan melakukan Reverse Engineering tanpa izin tertulis.
+
+---
+
+## Ikuti & dukung / Follow & support
+
+Dibangun dan dirawat oleh **Dea Saka Kurnia Putra** ([@DSKPutra](https://github.com/DSKPutra)) ·
+[PutraTalks](https://putratalks.vercel.app) · [MuseSkill.id](https://museskill.id)
+
+⭐ Kalau proyek ini bermanfaat, beri star dan follow [@DSKPutra](https://github.com/DSKPutra)
+untuk update AI security, cybersecurity, OT security, dan blockchain.
+Repo terkait: [All-About-Web3-Security](https://github.com/DSKPutra/All-About-Web3-Security) ·
+[All-About-OT-Security](https://github.com/DSKPutra/All-About-OT-Security) ·
+[Risetpedia](https://github.com/DSKPutra/risetpedia)
